@@ -84,7 +84,7 @@
 {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Background Remover Free", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "url": "https://techbysirkashif.com/background-remover/", "description": "Photo ka background AI se hatayein — 1 click mein. Transparent PNG download karein. Photo aapke browser se bahar nahi jati. Free.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PKR"}, "author": {"@type": "Person", "name": "Sir Kashif"}}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "AI remove kis photo par behtar kaam karta hai?", "acceptedAnswer": {"@type": "Answer", "text": "AI har subject ko pehchanta hai — product, shakhs, gaari, janwar ya graphic. Behtareen natija saaf subject aur contrasting background par milta hai. Baal ya fur wale kinare aur blurry photo par natija kamzor ho sakta hai."}}, {"@type": "Question", "name": "AI model pehli dafa kitna data download karta hai?", "acceptedAnswer": {"@type": "Answer", "text": "Behtareen AI model (lagbhag 109 MB) pehli dafa download hota hai — photo chunte hi download shuru ho jata hai aur baqi waqt screen par nazar aata hai. Agar internet bohat slow ho ya model load na ho sake to halka model (lagbhag 42 MB) khud istemal ho jata hai. Uske baad model browser mein save rehta hai aur dobara turant chalta hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein."}}, {"@type": "Question", "name": "Photo ki quality kaisi rahegi?", "acceptedAnswer": {"@type": "Answer", "text": "Photo zyada se zyada 1200 px tak rakhi jati hai — PNG download mein asli rang barkarar rehte hain, sirf background shaffaf hota hai."}}, {"@type": "Question", "name": "Meri photo kahin upload hoti hai?", "acceptedAnswer": {"@type": "Answer", "text": "Nahi — photo 100% browser mein rehti hai. Photo aapke browser mein hi process hoti hai; sirf AI model pehli dafa hamari website se load hota hai, photo kisi server par nahi jati."}}, {"@type": "Question", "name": "Download mein background kya hoga?", "acceptedAnswer": {"@type": "Answer", "text": "Download hamesha transparent (Shaffaf) PNG hota hai — kisi bhi photo ya design par lagaya ja sakta hai."}}, {"@type": "Question", "name": "Kin photos par nateeja kamzor ho sakta hai?", "acceptedAnswer": {"@type": "Answer", "text": "Baal ya fur ke bareek kinare, blurry photo, ya background se milta-julta rang — in par kinare naram ya halka sa halo reh sakta hai. Chhoti alag cheezein (jaise decoration ke dots) bhi hat sakti hain, kyunke AI sirf main subject rakhta hai."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "AI remove kis photo par behtar kaam karta hai?", "acceptedAnswer": {"@type": "Answer", "text": "AI har subject ko pehchanta hai — product, shakhs, gaari, janwar ya graphic. Behtareen natija saaf subject aur contrasting background par milta hai. Baal ya fur wale kinare aur blurry photo par natija kamzor ho sakta hai."}}, {"@type": "Question", "name": "AI model pehli dafa kitna data download karta hai?", "acceptedAnswer": {"@type": "Answer", "text": "AI model pehli dafa sirf lagbhag 5 MB download hota hai — chand seconds mein tayyar. Uske baad model browser mein save rehta hai. Agar aap Behtareen Quality chunein to bara model (lagbhag 42 MB) pehli dafa download hota hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein."}}, {"@type": "Question", "name": "Photo ki quality kaisi rahegi?", "acceptedAnswer": {"@type": "Answer", "text": "Photo zyada se zyada 1200 px tak rakhi jati hai — PNG download mein asli rang barkarar rehte hain, sirf background shaffaf hota hai."}}, {"@type": "Question", "name": "Meri photo kahin upload hoti hai?", "acceptedAnswer": {"@type": "Answer", "text": "Nahi — photo 100% browser mein rehti hai. Photo aapke browser mein hi process hoti hai; sirf AI model pehli dafa hamari website se load hota hai, photo kisi server par nahi jati."}}, {"@type": "Question", "name": "Download mein background kya hoga?", "acceptedAnswer": {"@type": "Answer", "text": "Download hamesha transparent (Shaffaf) PNG hota hai — kisi bhi photo ya design par lagaya ja sakta hai."}}, {"@type": "Question", "name": "Kin photos par nateeja kamzor ho sakta hai?", "acceptedAnswer": {"@type": "Answer", "text": "Baal ya fur ke bareek kinare, blurry photo, ya background se milta-julta rang — in par kinare naram ya halka sa halo reh sakta hai. Chhoti alag cheezein (jaise decoration ke dots) bhi hat sakti hain, kyunke AI sirf main subject rakhta hai."}}]}
 </script>
 <style>
 :root{
@@ -363,6 +363,7 @@ footer nav a{font-size:.88rem}
     <div class="btn-row" style="justify-content:center;margin-top:16px">
       <button type="button" class="btn btn-primary" id="removeBtn" style="font-size:1.05rem;padding:13px 28px" data-u="Background Hatayein" data-e="Remove Background">Background Hatayein</button>
     </div>
+    <p class="hint" style="text-align:center"><label style="cursor:pointer"><input type="checkbox" id="bestQuality"> <span data-u="Behtareen quality (bara model — pehli dafa lagbhag 42 MB download)" data-e="Best quality (large model — about 42 MB download the first time)">Behtareen quality (bara model — pehli dafa lagbhag 42 MB download)</span></label></p>
     <div class="progress" id="aiProgress" hidden><div id="aiProgressBar"></div></div>
     <p class="hint" id="aiStatus" aria-live="polite" style="text-align:center"></p>
     <div class="btn-row" style="justify-content:center;margin-top:10px">
@@ -372,7 +373,7 @@ footer nav a{font-size:.88rem}
       <button type="button" class="btn btn-primary" id="downloadBtn" hidden style="font-size:1.05rem;padding:13px 28px" data-u="PNG Download Karein" data-e="Download PNG">PNG Download Karein</button>
     </div>
     <p class="hint" id="toolInfo" aria-live="polite" style="text-align:center"></p>
-    <p class="hint" style="text-align:center" data-u="Pehli dafa behtareen AI model load hota hai (lagbhag 109 MB), is liye pehli dafa thora waqt lag sakta hai — uske baad browser mein save rehta hai. Internet bohat slow ho to halka model khud istemal ho jata hai." data-e="The first time, the AI model loads from our own website (about 42–84 MB), so it may take a little while the first time — after that it stays saved in your browser. On slow internet the lighter model is used automatically.">Pehli dafa behtareen AI model load hota hai (lagbhag 109 MB), is liye pehli dafa thora waqt lag sakta hai — uske baad browser mein save rehta hai. Internet bohat slow ho to halka model khud istemal ho jata hai.</p>
+    <p class="hint" style="text-align:center" data-u="Pehli dafa AI model load hota hai (sirf lagbhag 5 MB) — uske baad browser mein save rehta hai aur chand seconds mein result milta hai." data-e="The first time, the AI model loads from our own website (only about 5 MB) — after that it stays saved in your browser and results take a few seconds.">Pehli dafa AI model load hota hai (sirf lagbhag 5 MB) — uske baad browser mein save rehta hai aur chand seconds mein result milta hai.</p>
   </div>
   <div class="tip" data-u="&lt;b&gt;Privacy:&lt;/b&gt; Aapki photo kabhi server par upload nahi hoti — kaam 100% browser mein hota hai. Photo aapke browser mein hi process hoti hai; sirf AI model pehli dafa hamari website se load hota hai." data-e="&lt;b&gt;Privacy:&lt;/b&gt; Your photo is never uploaded to any server — the work happens 100% in your browser. In AI mode too, the photo is processed in your browser; only the model loads from the internet the first time."><b>Privacy:</b> Aapki photo kabhi server par upload nahi hoti — kaam 100% browser mein hota hai. AI mode mein bhi photo aapke browser mein hi process hoti hai; sirf model pehli dafa internet se load hota hai.</div>
 </section>
@@ -465,7 +466,7 @@ footer nav a{font-size:.88rem}
 <section class="card faq">
   <h2 data-u="Aksar Poochhe Jane Walay Sawal — FAQs" data-e="Frequently Asked Questions — FAQs">Aksar Poochhe Jane Walay Sawal — FAQs</h2>
   <details><summary data-u="AI remove kis photo par behtar kaam karta hai?" data-e="Which photos does AI remove work best on?">AI remove kis photo par behtar kaam karta hai?</summary><p data-u="AI har subject ko pehchanta hai — product, shakhs, gaari, janwar ya graphic. Behtareen natija saaf subject aur contrasting background par milta hai. Baal ya fur wale kinare aur blurry photo par natija kamzor ho sakta hai." data-e="AI recognises any subject — product, person, car, animal or graphic. The best results come from a clear subject with a contrasting background. Hair or furry edges and blurry photos can give weaker results.">AI har subject ko pehchanta hai — product, shakhs, gaari, janwar ya graphic. Behtareen natija saaf subject aur contrasting background par milta hai. Baal ya fur wale kinare aur blurry photo par natija kamzor ho sakta hai.</p></details>
-  <details><summary data-u="AI model pehli dafa kitna data download karta hai?" data-e="How much data does the AI model download the first time?">AI model pehli dafa kitna data download karta hai?</summary><p data-u="Behtareen AI model (lagbhag 109 MB) pehli dafa download hota hai — photo chunte hi download shuru ho jata hai aur baqi waqt screen par nazar aata hai. Agar internet bohat slow ho ya model load na ho sake to halka model (lagbhag 42 MB) khud istemal ho jata hai. Uske baad model browser mein save rehta hai aur dobara turant chalta hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein." data-e="The best AI model (about 109 MB) downloads the first time — it starts as soon as you choose a photo and the remaining time is shown on screen. If the internet is very slow or the model cannot load, the lighter model (about 42 MB) is used automatically. After that the model stays saved in your browser and runs instantly next time. If the model fails to load, check your internet and press 'Retry'.">Behtareen AI model (lagbhag 109 MB) pehli dafa download hota hai — photo chunte hi download shuru ho jata hai aur baqi waqt screen par nazar aata hai. Agar internet bohat slow ho ya model load na ho sake to halka model (lagbhag 42 MB) khud istemal ho jata hai. Uske baad model browser mein save rehta hai aur dobara turant chalta hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein.</p></details>
+  <details><summary data-u="AI model pehli dafa kitna data download karta hai?" data-e="How much data does the AI model download the first time?">AI model pehli dafa kitna data download karta hai?</summary><p data-u="AI model pehli dafa sirf lagbhag 5 MB download hota hai — chand seconds mein tayyar. Uske baad model browser mein save rehta hai. Agar aap Behtareen Quality chunein to bara model (lagbhag 42 MB) pehli dafa download hota hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein." data-e="The AI model downloads only about 5 MB the first time — ready in a few seconds. After that it stays saved in your browser. If you choose Best Quality, the large model (about 42 MB) downloads the first time instead. If the model fails to load, check your internet and press 'Retry'.">Behtareen AI model (lagbhag 109 MB) pehli dafa download hota hai — photo chunte hi download shuru ho jata hai aur baqi waqt screen par nazar aata hai. Agar internet bohat slow ho ya model load na ho sake to halka model (lagbhag 42 MB) khud istemal ho jata hai. Uske baad model browser mein save rehta hai aur dobara turant chalta hai. Agar model load na ho to internet check karein aur 'Dobara Try Karein' dabayein.</p></details>
   <details><summary data-u="Photo ki quality kaisi rahegi?" data-e="What will the photo quality be like?">Photo ki quality kaisi rahegi?</summary><p data-u="Photo zyada se zyada 1200 px tak rakhi jati hai — PNG download mein asli rang barkarar rehte hain, sirf background shaffaf hota hai." data-e="The photo is kept up to 1200 px — the PNG download keeps the original colours, only the background becomes transparent.">Photo zyada se zyada 1200 px tak rakhi jati hai — PNG download mein asli rang barkarar rehte hain, sirf background shaffaf hota hai.</p></details>
   <details><summary data-u="Meri photo kahin upload hoti hai?" data-e="Is my photo uploaded anywhere?">Meri photo kahin upload hoti hai?</summary><p data-u="Nahi — photo 100% browser mein rehti hai. Photo aapke browser mein hi process hoti hai; sirf AI model pehli dafa hamari website se load hota hai, photo kisi server par nahi jati." data-e="No — your photo stays 100% in your browser. The photo is processed in your browser; only the AI model loads from our own website the first time, the photo never goes to any server.">Nahi — photo 100% browser mein rehti hai. Photo aapke browser mein hi process hoti hai; sirf AI model pehli dafa hamari website se load hota hai, photo kisi server par nahi jati.</p></details>
   <details><summary data-u="Download mein background kya hoga?" data-e="What background will the download have?">Download mein background kya hoga?</summary><p data-u="Download hamesha transparent (Shaffaf) PNG hota hai — kisi bhi photo ya design par lagaya ja sakta hai." data-e="The download is always a transparent PNG — it can be placed on any photo or design.">Download hamesha transparent (Shaffaf) PNG hota hai — kisi bhi photo ya design par lagaya ja sakta hai.</p></details>
@@ -664,7 +665,6 @@ footer nav a{font-size:.88rem}
   var warmed = false;
   function warmModel(){
     if(warmed) return; warmed = true;
-    loadBiRefNet(null).catch(function(){});
     loadImgly().then(function(lib){
       try {
         if(lib && typeof lib.preload === "function"){
@@ -1010,6 +1010,104 @@ footer nav a{font-size:.88rem}
       });
     });
   }
+
+  /* ---------- U2Netp engine (v6, default — 4.6 MB, seconds) ---------- */
+  var u2Promise = null;
+  function loadU2Netp(onProgress){
+    if(!u2Promise){
+      u2Promise = loadOrt().then(function(ort){
+        var cacheName = "tbsr-u2netp-v1", cacheKey = "/assets/bg-models-u2netp/model.onnx";
+        function fromNet(){
+          return fetch(cacheKey).then(function(r){
+            if(!r.ok) throw new Error("model fetch " + r.status);
+            var total = +r.headers.get("content-length") || 4574861;
+            if(!r.body || !r.body.getReader) return r.arrayBuffer();
+            var reader = r.body.getReader(), parts = [], loaded = 0;
+            function pump(){
+              return reader.read().then(function(res){
+                if(res.done){
+                  var out = new Uint8Array(loaded), off = 0;
+                  parts.forEach(function(pt){ out.set(pt, off); off += pt.length; });
+                  return out.buffer;
+                }
+                parts.push(res.value); loaded += res.value.length;
+                if(onProgress) onProgress(loaded, total);
+                return pump();
+              });
+            }
+            return pump();
+          });
+        }
+        var getBytes;
+        if(window.caches){
+          getBytes = caches.open(cacheName).then(function(c){
+            return c.match(cacheKey).then(function(hit){
+              if(hit) return hit.arrayBuffer();
+              return fromNet().then(function(buf){
+                c.put(cacheKey, new Response(buf.slice(0))).catch(function(){});
+                return buf;
+              });
+            });
+          }).catch(function(){ return fromNet(); });
+        } else getBytes = fromNet();
+        return getBytes.then(function(bytes){
+          return ort.InferenceSession.create(bytes, { executionProviders: ["wasm"], enableMemPattern: false }).then(function(session){ return { ort: ort, session: session }; });
+        });
+      }).catch(function(e){ u2Promise = null; throw e; });
+    }
+    return u2Promise;
+  }
+  function attemptU2Netp(gen){
+    return new Promise(function(resolve){
+      var settled = false;
+      function finish(r){ if(!settled){ settled = true; resolve(r); } }
+      fetchPhase = true; fetchStartAt = Date.now(); lastProgressAt = Date.now();
+      var timer = setTimeout(function(){ finish({ ok: false, stage: "model" }); }, 120000);
+      loadU2Netp(birefProgress).then(function(eng){
+        if(gen !== curGen){ clearTimeout(timer); finish({ ok: false, stage: "abandoned" }); return; }
+        fetchPhase = false;
+        $("aiProgressBar").style.width = "100%";
+        $("aiStatus").textContent = T("aiRunning");
+        var S = 320, c = document.createElement("canvas");
+        c.width = S; c.height = S;
+        c.getContext("2d").drawImage(srcCanvas, 0, 0, S, S);
+        var idata = c.getContext("2d").getImageData(0, 0, S, S);
+        var mean = [0.485, 0.456, 0.406], std = [0.229, 0.224, 0.225];
+        var px = new Float32Array(3 * S * S);
+        for(var i = 0, n = S * S; i < n; i++){
+          px[i] = (idata.data[i * 4] / 255 - mean[0]) / std[0];
+          px[n + i] = (idata.data[i * 4 + 1] / 255 - mean[1]) / std[1];
+          px[2 * n + i] = (idata.data[i * 4 + 2] / 255 - mean[2]) / std[2];
+        }
+        var tensor = new eng.ort.Tensor("float32", px, [1, 3, S, S]);
+        return eng.session.run({ "input.1": tensor }).then(function(out){
+          if(gen !== curGen){ clearTimeout(timer); finish({ ok: false, stage: "abandoned" }); return; }
+          var d = out["1959"].data, mn = Infinity, mx = -Infinity;
+          for(var k = 0; k < d.length; k++){ if(d[k] < mn) mn = d[k]; if(d[k] > mx) mx = d[k]; }
+          var mc = document.createElement("canvas");
+          mc.width = S; mc.height = S;
+          var mctx = mc.getContext("2d");
+          var mid = mctx.createImageData(S, S);
+          for(var i2 = 0, n2 = S * S; i2 < n2; i2++){
+            var a = (d[i2] - mn) / (mx - mn + 1e-9);
+            mid.data[i2 * 4] = 255; mid.data[i2 * 4 + 1] = 255; mid.data[i2 * 4 + 2] = 255;
+            mid.data[i2 * 4 + 3] = Math.round(a * 255);
+          }
+          mctx.putImageData(mid, 0, 0);
+          var out2 = document.createElement("canvas");
+          out2.width = state.w; out2.height = state.h;
+          out2.getContext("2d").drawImage(mc, 0, 0, state.w, state.h);
+          out2.toBlob(function(b){
+            clearTimeout(timer);
+            b ? finish({ ok: true, blob: b, model: "u2netp" }) : finish({ ok: false, stage: "process" });
+          }, "image/png");
+        });
+      }).catch(function(e){
+        clearTimeout(timer);
+        finish({ ok: false, stage: fetchPhase ? "model" : "process" });
+      });
+    });
+  }
   function runAI(){
     if(!state.hasImage){ err(T("errNoPhoto")); return; }
     if(state.aiBusy) return;
@@ -1085,10 +1183,10 @@ footer nav a{font-size:.88rem}
             var gj = gy * W + gx, go = gj * 4;
             var gr = Math.abs(orig.data[go] - orig.data[go - 4]) + Math.abs(orig.data[go + 1] - orig.data[go - 3]) + Math.abs(orig.data[go + 2] - orig.data[go - 2])
                    + Math.abs(orig.data[go] - orig.data[go - W * 4]) + Math.abs(orig.data[go + 1] - orig.data[go - W * 4 + 1]) + Math.abs(orig.data[go + 2] - orig.data[go - W * 4 + 2]);
-            if(gr > 60) barrier[gj] = 1;
+            if(gr > 45) barrier[gj] = 1;
           }
           var dil = new Uint8Array(N);
-          for(var pass = 0; pass < 3; pass++){
+          for(var pass = 0; pass < 4; pass++){
             var src = pass === 0 ? barrier : dil, dst = new Uint8Array(N);
             for(var y2 = 0; y2 < H; y2++) for(var x2 = 0; x2 < W; x2++){
               var j2 = y2 * W + x2;
@@ -1136,7 +1234,7 @@ footer nav a{font-size:.88rem}
             /* v4.6: enclosed real background matches bg colour AND the
                model kept it confidently (high raw). Ghosted subject
                parts (cream cap) have low raw and stay solid. */
-            var fill = (n <= 300 || !(medDist < 14 && medRaw >= 120)) ? 255 : 0;
+            var fill = (n <= 300 || medDist >= 6) ? 255 : 0;
             for(var c2 = 0; c2 < n; c2++) mask[comp[c2]] = fill;
           }
           /* barrier solid, exterior transparent, soft 2px boundary band */
@@ -1186,16 +1284,21 @@ footer nav a{font-size:.88rem}
       $("retryBtn").hidden = false;
       err(stage === "lib" ? T("errLib") : stage === "model" ? T("errModel") : T("errProcess"));
     }
-    /* v5: BiRefNet first (best matte quality). If it cannot load
-       or run, fall back to the ISNet flow below. */
-    attemptBiRefNet(gen).then(function(rb){
-      if(gen !== curGen || rb.stage === "abandoned") return;
-      if(rb.ok){ finishOk(rb.blob, rb.model); return; }
-      aiDl = { cur: {}, tot: {} };
-      $("aiProgressBar").style.width = "0%";
-      $("aiStatus").textContent = T("aiFallback");
+    /* v6: U2Netp by default (4.6 MB, seconds). ISNet (42 MB) only
+       when the user ticks Behtareen Quality. */
+    var wantBest = $("bestQuality") && $("bestQuality").checked;
+    if(wantBest){
       runISNet();
-    });
+    } else {
+      attemptU2Netp(gen).then(function(rb){
+        if(gen !== curGen || rb.stage === "abandoned") return;
+        if(rb.ok){ finishOk(rb.blob, rb.model); return; }
+        aiDl = { cur: {}, tot: {} };
+        $("aiProgressBar").style.width = "0%";
+        $("aiStatus").textContent = T("aiFallback");
+        runISNet();
+      });
+    }
     function runISNet(){
     /* v4.1: first model chosen by connection speed (slow links start
        with the 42 MB model). If the first attempt stalls, is too
