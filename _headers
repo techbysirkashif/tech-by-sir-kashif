@@ -20,3 +20,7 @@
   Content-Type: image/png
 /assets/apple-touch-icon.png
   Content-Type: image/png
+
+/background-remover/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
