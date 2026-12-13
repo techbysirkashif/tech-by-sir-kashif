@@ -1,0 +1,1 @@
+if(location.hostname.endsWith('.pages.dev')){var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);}

@@ -1,0 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+/
+  Content-Type: text/html; charset=utf-8
+/index.html
+  Content-Type: text/html; charset=utf-8
+/:slug/
+  Content-Type: text/html; charset=utf-8
+/:slug/index.html
+  Content-Type: text/html; charset=utf-8
+/favicon.ico
+  Content-Type: image/x-icon
+/assets/favicon-48.png
+  Content-Type: image/png
+/assets/favicon-96.png
+  Content-Type: image/png
+/assets/favicon-192.png
+  Content-Type: image/png
+/assets/favicon-512.png
+  Content-Type: image/png
+/assets/apple-touch-icon.png
+  Content-Type: image/png
