@@ -34,6 +34,7 @@ MOBILES = load('mobiles.json')
 FAQS = load('faq.json')
 CAT_BY_KEY = {c['key']: c for c in CATS}
 ART_BY_ID = {a['id']: a for a in ARTICLES}
+ART_BY_SLUG = {a['slug']: a for a in ARTICLES}
 BADGE = {'mobile':'badge-mobile','launches':'badge-launches','ai':'badge-ai','ai-photo':'badge-ai-photo',
  'earning':'badge-earning','ai-news':'badge-ai-news','career':'badge-career','edu':'badge-edu',
  'battery':'badge-battery','performance':'badge-performance','laptop':'badge-laptop','wifi':'badge-wifi',
@@ -434,6 +435,20 @@ AUTHOR_BOX = '''<aside class="author-box" aria-label="Author">
     </div>
   </aside>'''
 
+def related_card(r):
+    """Clean related-article card: thumbnail + compact badge span + title + excerpt.
+    Badge must stay a <span> — an <a> badge inside the card <a> is invalid HTML and
+    browsers tear the card apart (empty boxes, giant gold ovals, scattered text)."""
+    return (f'<a class="related-card" href="/{r["slug"]}/">'
+            f'<span class="related-thumb"><img src="/{r["image"]}" alt="{esc(r["imageAlt"]["ur"])}" '
+            f'data-alt-u="{esc(r["imageAlt"]["ur"])}" data-alt-e="{esc(r["imageAlt"]["en"])}" '
+            f'loading="lazy" width="640" height="360" /></span>'
+            f'<span class="related-body"><span class="badge {BADGE.get(r["cat"], "badge-help")}" '
+            f'data-u="{esc(r["catLabel"]["ur"])}" data-e="{esc(r["catLabel"]["en"])}">{esc(r["catLabel"]["ur"])}</span>'
+            f'<b data-u="{esc(r["title"]["ur"])}" data-e="{esc(r["title"]["en"])}">{esc(r["title"]["ur"])}</b>'
+            f'<span class="related-ex" data-u="{esc(r["excerpt"]["ur"])}" data-e="{esc(r["excerpt"]["en"])}">{esc(r["excerpt"]["ur"])}</span>'
+            f'</span></a>')
+
 # ---------- article pages: category label/breadcrumb -> category page ----------
 patched = 0
 for a in ARTICLES:
@@ -456,6 +471,17 @@ for a in ARTICLES:
     # author box after article body (before related/reviews); idempotent
     if 'class="author-box"' not in s:
         s = s.replace('</article>', '</article>\n  ' + AUTHOR_BOX, 1)
+    # related cards: rebuild from data (old shells baked nested <a> badges that
+    # browsers tear apart; keep the same related picks/order, fix the markup)
+    _rm = re.search(r'(<div class="related-grid"[^>]*>)(.*?)(</div>\s*</div>)', s, flags=re.S)
+    if _rm:
+        _hrefs = []
+        for _h in re.findall(r'href="/([a-z0-9-]+)/"', _rm.group(2)):
+            if _h in ART_BY_SLUG and _h != a['slug'] and _h not in _hrefs:
+                _hrefs.append(_h)
+        if _hrefs:
+            _cards = '\n'.join(related_card(ART_BY_SLUG[_h]) for _h in _hrefs[:3])
+            s = s[:_rm.start(2)] + '\n' + _cards + '\n' + s[_rm.end(2):]
     # BlogPosting author -> Person (Kashif Shahzad) with @id
     s = re.sub(r'"author":\s*\{[^}]*\}', '"author": ' + json.dumps(PERSON, ensure_ascii=False), s, count=1)
     s = s.replace('<meta name="author" content="Sir Kashif" />', '<meta name="author" content="Kashif Shahzad" />')
