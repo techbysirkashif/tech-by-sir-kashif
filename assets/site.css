@@ -871,3 +871,6 @@ input,select,textarea{font-size:16px}
   .hero-banner-articles{left:3.4%;top:68.5%;width:44.6%;height:max(44px,8.4%)}
   .hero-banner-help{left:51.5%;top:68.5%;width:45.1%;height:max(44px,8.4%)}
 }
+.about-skills{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}.sk-chip{background:rgba(255,184,28,.12);border:1px solid rgba(255,184,28,.45);color:#FFE9B8;font-size:.74rem;font-weight:700;border-radius:999px;padding:5px 11px;line-height:1.2}
+
+.about-txt h2 .gold{margin-left:.22em}

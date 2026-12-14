@@ -410,6 +410,30 @@ write_page('faq/index.html',
                  SITE+'/faq/', 'Aksar Poochhe Jane Walay Sawal — FAQ', 'Frequently Asked Questions — FAQ', body,
                  [crumb_schema([('Home','Home','/'), ('FAQ','FAQ','/faq/')]), faq_schema(FAQS)]))
 
+# ---------- author box + Person schema (Phase 6 trust, 2026-12-14) ----------
+PERSON_ID = SITE + '/about/#sir-kashif'
+PERSON = {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    "name": "Kashif Shahzad",
+    "alternateName": "Sir Kashif",
+    "url": SITE + "/about/",
+    "image": SITE + "/assets/sir-kashif-og-1200x630.jpg",
+    "jobTitle": "Teacher & Digital Marketer",
+    "knowsAbout": ["Physics", "Technology", "Digital Marketing", "Designing", "Website Development"],
+}
+AUTHOR_BOX = '''<aside class="author-box" aria-label="Author">
+    <img src="/assets/sir-kashif-about-600.webp" alt="Kashif Shahzad (Sir Kashif)" width="600" height="600" loading="lazy" />
+    <div class="author-box-body">
+      <div class="author-eyebrow" data-u="Likha Gaya" data-e="Written By">Likha Gaya</div>
+      <div class="author-name">Kashif Shahzad (Sir Kashif)</div>
+      <div class="author-role" data-u="Tech by Sir Kashif ke founder" data-e="Founder, Tech by Sir Kashif">Tech by Sir Kashif ke founder</div>
+      <p class="author-bio" data-u="Physics aur Technology mein 16 saal ki taleem ke saath digital marketing (3–4 saal), designing (2–3 saal) aur website development ka amli tajurba — eRozgaar Pakistan se professional courses bhi mukammal kiye hain. Senior classes ko skill development ki training dete hain, Shahbano Educational School System chalate hain, aur har guide aur tool pehle khud test karke publish karte hain." data-e="16 years of education in Physics and Technology, with hands-on experience in digital marketing (3–4 years), designing (2–3 years) and website development, plus professional courses from eRozgaar Pakistan. He trains senior classes in skill development, runs Shahbano Educational School System, and personally tests every guide and tool before publishing.">Physics aur Technology mein 16 saal ki taleem ke saath digital marketing (3–4 saal), designing (2–3 saal) aur website development ka amli tajurba — eRozgaar Pakistan se professional courses bhi mukammal kiye hain. Senior classes ko skill development ki training dete hain, Shahbano Educational School System chalate hain, aur har guide aur tool pehle khud test karke publish karte hain.</p>
+      <div class="author-chips"><span class="author-chip" data-u="Physics aur Technology" data-e="Physics &amp; Technology">Physics aur Technology</span><span class="author-chip">Digital Marketing</span><span class="author-chip">Designing</span><span class="author-chip">Website Development</span><span class="author-chip">Facebook Marketing</span><span class="author-chip">Skill Training</span></div>
+      <a class="author-btn" href="/about/" data-u="Sir Kashif ke baare mein aur parhein →" data-e="Read more about Sir Kashif →">Sir Kashif ke baare mein aur parhein →</a>
+    </div>
+  </aside>'''
+
 # ---------- article pages: category label/breadcrumb -> category page ----------
 patched = 0
 for a in ARTICLES:
@@ -429,11 +453,33 @@ for a in ARTICLES:
     s = s.replace('href="/#cat-h"', 'href="/categories/"')
     s = s.replace('href="/#articles"', 'href="/articles/"')
     s = s.replace('href="/#faq"', 'href="/faq/"')
+    # author box after article body (before related/reviews); idempotent
+    if 'class="author-box"' not in s:
+        s = s.replace('</article>', '</article>\n  ' + AUTHOR_BOX, 1)
+    # BlogPosting author -> Person (Kashif Shahzad) with @id
+    s = re.sub(r'"author":\s*\{[^}]*\}', '"author": ' + json.dumps(PERSON, ensure_ascii=False), s, count=1)
+    s = s.replace('<meta name="author" content="Sir Kashif" />', '<meta name="author" content="Kashif Shahzad" />')
+    # JSON-LD hygiene: drop trailing commas before ] or } inside ld+json blocks
+    def _ld_fix(m):
+        return '<script type="application/ld+json">' + re.sub(r',(\s*[\]}])', r'\1', m.group(1)) + '</script>'
+    s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', _ld_fix, s, flags=re.S)
     if s != orig:
         open(path, 'w', encoding='utf-8').write(s); patched += 1
     else:
         print('WARN article not patched:', a['slug'])
 print('articles patched:', patched)
+
+# ---------- /about/: ProfilePage + Person schema (idempotent) ----------
+about_path = os.path.join(ROOT, 'about', 'index.html')
+about_s = open(about_path, encoding='utf-8').read()
+if '"ProfilePage"' not in about_s:
+    profile = {"@context": "https://schema.org", "@type": "ProfilePage",
+               "url": SITE + "/about/", "name": "About — Kashif Shahzad (Sir Kashif)",
+               "mainEntity": PERSON}
+    block = '<script type="application/ld+json">\n' + json.dumps(profile, ensure_ascii=False, indent=2) + '\n</script>\n'
+    about_s = about_s.replace('</head>', block + '</head>', 1)
+    open(about_path, 'w', encoding='utf-8').write(about_s)
+    print('about ProfilePage schema added')
 
 # ---------- sitemap + redirects ----------
 def mtime(path):
