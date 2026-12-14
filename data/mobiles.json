@@ -1,0 +1,308 @@
+[
+ {
+  "id": "hot50i",
+  "brand": "Infinix",
+  "name": "Infinix Hot 50i",
+  "img": "assets/phone-legacy-4.webp",
+  "gallery": [
+   "assets/phone-legacy-4.webp",
+   "assets/phone-legacy-1.webp",
+   "assets/phone-legacy-9.webp"
+  ],
+  "article": 4,
+  "price": 27999,
+  "score": 8.2,
+  "ribbon": "Budget King",
+  "ribbonCls": "green",
+  "specs": [
+   [
+    "RAM",
+    "6GB"
+   ],
+   [
+    "Storage",
+    "128GB"
+   ],
+   [
+    "Battery",
+    "5000mAh"
+   ],
+   [
+    "Best For",
+    "Roz ke kaam"
+   ]
+  ],
+  "pros": [
+   "Is qeemat mein sab se balanced mobile",
+   "Battery aaram se poora din nikalti hai"
+  ],
+  "en": {
+   "specs": [
+    [
+     "RAM",
+     "6GB"
+    ],
+    [
+     "Storage",
+     "128GB"
+    ],
+    [
+     "Battery",
+     "5000mAh"
+    ],
+    [
+     "Best For",
+     "Everyday use"
+    ]
+   ],
+   "pros": [
+    "The most balanced phone at this price",
+    "Battery easily lasts a full day"
+   ]
+  },
+  "articleSlug": "best-mobile-under-30000-in-pakistan"
+ },
+ {
+  "id": "redmi14",
+  "brand": "Xiaomi",
+  "name": "Xiaomi Redmi Note 14",
+  "img": "assets/phone-legacy-1.webp",
+  "gallery": [
+   "assets/phone-legacy-1.webp",
+   "assets/phone-legacy-4.webp",
+   "assets/phone-legacy-3.webp"
+  ],
+  "article": 1,
+  "price": 53999,
+  "score": 9,
+  "ribbon": "Top Pick",
+  "ribbonCls": "",
+  "specs": [
+   [
+    "RAM",
+    "8GB"
+   ],
+   [
+    "Storage",
+    "256GB"
+   ],
+   [
+    "Camera",
+    "108MP"
+   ],
+   [
+    "Best For",
+    "Camera + All-round"
+   ]
+  ],
+  "pros": [
+   "108MP camera is range mein best class",
+   "Tez charging aur bara storage"
+  ],
+  "en": {
+   "pros": [
+    "108MP camera — best in its class in this range",
+    "Fast charging and big storage"
+   ]
+  },
+  "articleSlug": "best-mobile-under-50000-in-pakistan-2026"
+ },
+ {
+  "id": "a16",
+  "brand": "Samsung",
+  "name": "Samsung Galaxy A16",
+  "img": "assets/phone-legacy-3.webp",
+  "gallery": [
+   "assets/phone-legacy-3.webp",
+   "assets/phone-legacy-1.webp",
+   "assets/phone-legacy-2.webp"
+  ],
+  "article": 3,
+  "price": 54999,
+  "score": 8.4,
+  "ribbon": "Brand Value",
+  "ribbonCls": "amber",
+  "specs": [
+   [
+    "RAM",
+    "6GB"
+   ],
+   [
+    "Storage",
+    "128GB"
+   ],
+   [
+    "Display",
+    "Super AMOLED"
+   ],
+   [
+    "Best For",
+    "Lamba istemal"
+   ]
+  ],
+  "pros": [
+   "Samsung ki bharose wali quality",
+   "Super AMOLED display is qeemat mein"
+  ],
+  "en": {
+   "specs": [
+    [
+     "RAM",
+     "6GB"
+    ],
+    [
+     "Storage",
+     "128GB"
+    ],
+    [
+     "Display",
+     "Super AMOLED"
+    ],
+    [
+     "Best For",
+     "Long-term use"
+    ]
+   ],
+   "pros": [
+    "Samsung's trusted quality",
+    "Super AMOLED display at this price"
+   ]
+  },
+  "articleSlug": "samsung-galaxy-a36-price-in-pakistan"
+ },
+ {
+  "id": "note50",
+  "brand": "Infinix",
+  "name": "Infinix Note 50",
+  "img": "assets/phone-legacy-2.webp",
+  "gallery": [
+   "assets/phone-legacy-2.webp",
+   "assets/phone-legacy-1.webp",
+   "assets/phone-legacy-4.webp"
+  ],
+  "article": 2,
+  "price": 74999,
+  "score": 8.8,
+  "ribbon": "Gaming Choice",
+  "ribbonCls": "",
+  "specs": [
+   [
+    "RAM",
+    "8GB"
+   ],
+   [
+    "Storage",
+    "256GB"
+   ],
+   [
+    "Display",
+    "144Hz"
+   ],
+   [
+    "Battery",
+    "5200mAh"
+   ]
+  ],
+  "pros": [
+   "144Hz smooth display — gaming ke liye best",
+   "256GB storage, photos ki tension khatam"
+  ],
+  "en": {
+   "pros": [
+    "144Hz smooth display — best for gaming",
+    "256GB storage — no more photo worries"
+   ]
+  },
+  "articleSlug": "infinix-note-50-price-in-pakistan-review-urdu"
+ },
+ {
+  "id": "v40e",
+  "brand": "Vivo",
+  "name": "Vivo V40e",
+  "img": "assets/phone-legacy-1.webp",
+  "gallery": [
+   "assets/phone-legacy-1.webp",
+   "assets/phone-legacy-3.webp",
+   "assets/phone-legacy-4.webp"
+  ],
+  "article": 1,
+  "price": 99999,
+  "score": 8.6,
+  "ribbon": "Battery Star",
+  "ribbonCls": "green",
+  "specs": [
+   [
+    "RAM",
+    "8GB"
+   ],
+   [
+    "Storage",
+    "256GB"
+   ],
+   [
+    "Battery",
+    "5500mAh"
+   ],
+   [
+    "Best For",
+    "Battery + Camera"
+   ]
+  ],
+  "pros": [
+   "5500mAh — sab se bari battery is list mein",
+   "Premium look aur halka design"
+  ],
+  "en": {
+   "pros": [
+    "5500mAh — the biggest battery on this list",
+    "Premium look and a light design"
+   ]
+  },
+  "articleSlug": "best-mobile-under-50000-in-pakistan-2026"
+ },
+ {
+  "id": "a36",
+  "brand": "Samsung",
+  "name": "Samsung Galaxy A36",
+  "img": "assets/phone-legacy-3.webp",
+  "gallery": [
+   "assets/phone-legacy-3.webp",
+   "assets/phone-legacy-2.webp",
+   "assets/phone-legacy-1.webp"
+  ],
+  "article": 3,
+  "price": 109999,
+  "score": 9.2,
+  "ribbon": "Best Overall",
+  "ribbonCls": "amber",
+  "specs": [
+   [
+    "RAM",
+    "8GB"
+   ],
+   [
+    "Storage",
+    "256GB"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Display",
+    "Super AMOLED"
+   ]
+  ],
+  "pros": [
+   "5G ke saath 4–5 saal ki update support",
+   "Camera aur display dono top class"
+  ],
+  "en": {
+   "pros": [
+    "4–5 years of update support, with 5G",
+    "Camera and display both top class"
+   ]
+  },
+  "articleSlug": "samsung-galaxy-a36-price-in-pakistan"
+ }
+]

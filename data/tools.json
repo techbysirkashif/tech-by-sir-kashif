@@ -1,0 +1,240 @@
+[
+ {
+  "slug": "cv-maker",
+  "url": "/cv-maker/",
+  "title": {
+   "ur": "CV Maker",
+   "en": "CV Maker"
+  },
+  "desc": {
+   "ur": "Free CV maker online — 6 professional styles, photo ke saath CV banayein. PDF aur Word download, no signup, no watermark. Mobile se bhi ban jata hai.",
+   "en": "Free CV maker — build your CV in 6 professional styles, PDF and Word download."
+  },
+  "icon": "📄",
+  "home": true
+ },
+ {
+  "slug": "passport-size-photo-maker",
+  "url": "/passport-size-photo-maker/",
+  "title": {
+   "ur": "Passport Size Photo Maker",
+   "en": "Passport Size Photo Maker"
+  },
+  "desc": {
+   "ur": "Free passport size photo maker Pakistan — 35×45mm ya 2×2 inch, safed background, KB limit aur 4×6 print sheet. Photo browser se bahar nahi jati.",
+   "en": "Make a 35×45mm or 2×2 inch passport photo — crop it and get a 4×6 print sheet."
+  },
+  "icon": "🪪",
+  "home": true
+ },
+ {
+  "slug": "background-remover",
+  "url": "/background-remover/",
+  "title": {
+   "ur": "Background Remover",
+   "en": "Background Remover"
+  },
+  "desc": {
+   "ur": "Photo ka background AI se hatayein — 1 click mein transparent PNG, full quality. remove.bg ki website band honay ke baad free alternative. No upload.",
+   "en": "Remove a photo's background — with AI, by colour or with a brush."
+  },
+  "icon": "🖼️",
+  "home": true
+ },
+ {
+  "slug": "image-to-pdf-converter",
+  "url": "/image-to-pdf-converter/",
+  "title": {
+   "ur": "Image to PDF Converter",
+   "en": "Image to PDF Converter"
+  },
+  "desc": {
+   "ur": "Photos ko PDF banayein — kayi JPG/PNG aik PDF mein, A4 pages ke saath. Files browser se bahar nahi jatin. Free online converter, bina signup.",
+   "en": "Turn several photos into one PDF — A4 pages."
+  },
+  "icon": "📄",
+  "home": true
+ },
+ {
+  "slug": "percentage-calculator",
+  "url": "/percentage-calculator/",
+  "title": {
+   "ur": "Board Percentage Calculator",
+   "en": "Board Percentage Calculator"
+  },
+  "desc": {
+   "ur": "Board percentage calculator — marks ki percentage aur grade nikalein (obtained ÷ total × 100). Naya IBCC grade A++ to U aur purana grade — dono saath.",
+   "en": "Find your Matric and FSc marks percentage, grade and division instantly."
+  },
+  "icon": "🧮",
+  "home": true
+ },
+ {
+  "slug": "electricity-bill-calculator",
+  "url": "/electricity-bill-calculator/",
+  "title": {
+   "ur": "Electricity Bill Calculator Pakistan",
+   "en": "Electricity Bill Calculator Pakistan"
+  },
+  "desc": {
+   "ur": "Bijli bill calculator Pakistan 2026 — units dal kar LESCO, FESCO, MEPCO ya K-Electric ka bill nikalein. GST, surcharge aur 200-unit warning ke saath.",
+   "en": "Electricity bill calculator Pakistan — apne units se bijli ka bill check karein. Protected aur unprotected tariff, GST aur surcharge ke saath."
+  },
+  "icon": "",
+  "home": true
+ },
+ {
+  "slug": "age-calculator",
+  "url": "/age-calculator/",
+  "title": {
+   "ur": "Age Calculator",
+   "en": "Age Calculator"
+  },
+  "desc": {
+   "ur": "Apni sahi umar nikalein — saal, mahine, din, kul din aur agla birthday. Date of birth dalte hi foran jawab. Free online age calculator.",
+   "en": "Find your exact age — years, months, days and your next birthday."
+  },
+  "icon": "🎂",
+  "home": false
+ },
+ {
+  "slug": "image-compressor",
+  "url": "/image-compressor/",
+  "title": {
+   "ur": "Image Compressor Pakistan",
+   "en": "Image Compressor Pakistan"
+  },
+  "desc": {
+   "ur": "Image compressor — photo ka size 20KB, 50KB ya 100KB tak kam karein, quality waisi ki waisi. JPG, PNG, WebP — free online, photo upload nahi hoti.",
+   "en": "Image compressor — photo ka size kam karein, quality waisi ki waisi. JPG, PNG aur WebP — free, online aur bina account ke."
+  },
+  "icon": "",
+  "home": false
+ },
+ {
+  "slug": "image-downloader",
+  "url": "/image-downloader/",
+  "title": {
+   "ur": "Image Downloader",
+   "en": "Image Downloader"
+  },
+  "desc": {
+   "ur": "Direct image link (.jpg, .png, .webp, .gif) se photo preview aur download karein — format change aur resize bhi. Free tool, Roman Urdu mein.",
+   "en": "Direct image link (.jpg, .png, .webp, .gif) se photo preview aur download karein — format change aur resize bhi karein. Free tool, Roman Urdu mein."
+  },
+  "icon": "",
+  "home": false
+ },
+ {
+  "slug": "pta-tax-calculator",
+  "url": "/pta-tax-calculator/",
+  "title": {
+   "ur": "PTA Tax Calculator Pakistan 2026",
+   "en": "PTA Tax Calculator Pakistan 2026"
+  },
+  "desc": {
+   "ur": "PTA tax calculator 2026 — mobile phone tax Pakistan: passport ya CNIC par kitna tax lagega, SRO rates se foran check karein. DIRBS guide ke saath.",
+   "en": "PTA tax calculator — apne mobile ka PTA tax check karein. Passport ya CNIC par tax, SRO rates aur DIRBS registration — asaan Roman Urdu mein."
+  },
+  "icon": "",
+  "home": false
+ },
+ {
+  "slug": "qr-code-generator",
+  "url": "/qr-code-generator/",
+  "title": {
+   "ur": "QR Code Generator",
+   "en": "QR Code Generator"
+  },
+  "desc": {
+   "ur": "QR code banayein — link, text ya number ka QR, size aur error level chunein, PNG download karein. Free online QR generator, bina signup.",
+   "en": "Make a QR code for a link or text — download it as PNG."
+  },
+  "icon": "🔲",
+  "home": false
+ },
+ {
+  "slug": "roman-urdu-to-urdu-converter",
+  "url": "/roman-urdu-to-urdu-converter/",
+  "title": {
+   "ur": "Roman Urdu to Urdu Converter Free",
+   "en": "Roman Urdu to Urdu Converter Free"
+  },
+  "desc": {
+   "ur": "Roman Urdu to Urdu converter — Roman Urdu likhein, Urdu script mein badlein. Type karte hi foran conversion. Free online tool.",
+   "en": "Roman Urdu to Urdu converter — Roman Urdu likhein, Urdu script mein badlein. Free online tool, asaan Roman Urdu mein."
+  },
+  "icon": "",
+  "home": false
+ },
+ {
+  "slug": "syllabus-maker",
+  "url": "/syllabus-maker/",
+  "title": {
+   "ur": "Syllabus Maker",
+   "en": "Syllabus Maker"
+  },
+  "desc": {
+   "ur": "Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein aur print karein. Teachers ke liye asaan tool.",
+   "en": "Free school syllabus maker — make a class syllabus in A4, PDF and Word download."
+  },
+  "icon": "📚",
+  "home": false
+ },
+ {
+  "slug": "test-maker",
+  "url": "/test-maker/",
+  "title": {
+   "ur": "Test Maker",
+   "en": "Test Maker"
+  },
+  "desc": {
+   "ur": "Free test paper maker — MCQs, short aur long sawalon ka paper banayein, answer key ke saath. English aur Urdu dono aik saath (Dual). Print, PDF, Word.",
+   "en": "Free question paper maker — make a test paper with a bubble sheet and answer key."
+  },
+  "icon": "🧾",
+  "home": false
+ },
+ {
+  "slug": "watermark-remover",
+  "url": "/watermark-remover/",
+  "title": {
+   "ur": "Watermark Remover Pakistan",
+   "en": "Watermark Remover Pakistan"
+  },
+  "desc": {
+   "ur": "Apni photo se watermark, text ya logo hatayein — brush se nishan lagayein, ek click mein saaf. Free online tool, photo upload nahi hoti.",
+   "en": "Apni photo se watermark, text ya logo hatayein — free online tool. Brush se nishan lagayein, ek click mein saaf karein. Photo kahin upload nahi hoti."
+  },
+  "icon": "",
+  "home": false
+ },
+ {
+  "slug": "word-pdf-converter",
+  "url": "/word-pdf-converter/",
+  "title": {
+   "ur": "Word PDF Converter",
+   "en": "Word PDF Converter"
+  },
+  "desc": {
+   "ur": "Word file ko PDF aur PDF ko Word banayein — free, fast aur private. Files aapke browser se bahar nahi jatin. Bina account ke online converter.",
+   "en": "Convert Word to PDF and PDF to Word."
+  },
+  "icon": "📝",
+  "home": false
+ },
+ {
+  "slug": "zakat-calculator",
+  "url": "/zakat-calculator/",
+  "title": {
+   "ur": "Zakat Calculator Pakistan 2026",
+   "en": "Zakat Calculator Pakistan 2026"
+  },
+  "desc": {
+   "ur": "Zakat calculator Pakistan — apni zakat 2.5% ke hisaab se nikalein. Gold aur silver nisab, cash aur business stock — asaan Roman Urdu mein.",
+   "en": "Zakat calculator Pakistan — apni zakat 2.5% ke hisaab se nikalein. Gold aur silver nisab, cash aur business — asaan Roman Urdu mein."
+  },
+  "icon": "",
+  "home": false
+ }
+]

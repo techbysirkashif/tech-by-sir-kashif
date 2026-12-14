@@ -1,0 +1,138 @@
+[
+ {
+  "id": "faq1",
+  "q": {
+   "ur": "Pakistan mein Rs 30,000 se kam best mobile kaun sa hai?",
+   "en": "Which is the best mobile under Rs 30,000 in Pakistan?"
+  },
+  "a": {
+   "ur": "Infinix Hot 50i (Rs 27,999), Tecno Spark 20 aur Redmi A3 is budget mein best hain. Roz ke kaam, WhatsApp, YouTube aur battery ke liye kam az kam 4GB RAM wala mobile lein. Poori list ke liye upar wala <b>Best Mobile Under 30000</b> article parhein.",
+   "en": "The Infinix Hot 50i (Rs 27,999), Tecno Spark 20 and Redmi A3 are the best in this budget. For everyday work, WhatsApp, YouTube and battery, buy a phone with at least 4GB RAM. For the full list, read the <b>Best Mobile Under 30000</b> article above."
+  },
+  "home": true
+ },
+ {
+  "id": "faq2",
+  "q": {
+   "ur": "Rs 50,000 ke andar kaun sa mobile lena chahiye — camera ya gaming ke liye?",
+   "en": "Which mobile should you buy under Rs 50,000 — for camera or for gaming?"
+  },
+  "a": {
+   "ur": "Camera ke liye Xiaomi Redmi Note 14 (108MP), gaming ke liye Infinix Note 40 aur brand bharose ke liye Samsung Galaxy A15 best choices hain. Details <b>Best Mobile Under 50000 in Pakistan</b> article mein hain.",
+   "en": "For camera, the Xiaomi Redmi Note 14 (108MP); for gaming, the Infinix Note 40; and for brand trust, the Samsung Galaxy A15 are the best choices. Details are in the <b>Best Mobile Under 50000 in Pakistan</b> article."
+  },
+  "home": true
+ },
+ {
+  "id": "faq3",
+  "q": {
+   "ur": "Mobile hang ho jaye to shop jane se pehle kya karein?",
+   "en": "If your mobile hangs, what should you do before going to the shop?"
+  },
+  "a": {
+   "ur": "Restart karein, storage khali rakhein, recent apps band karein, kharab app ka cache clear karein, software update karein aur Safe Mode se masla wali app pakrein. Step-by-step hal <b>Mobile Hang</b> wali guide mein hai.",
+   "en": "Restart it, keep storage free, close recent apps, clear the faulty app's cache, update the software and catch the problem app using Safe Mode. The step-by-step fix is in the <b>Mobile Hang</b> guide."
+  },
+  "home": true
+ },
+ {
+  "id": "faq4",
+  "q": {
+   "ur": "Gemini aur ChatGPT se free mein kya kya ho sakta hai?",
+   "en": "What can you do for free with Gemini and ChatGPT?"
+  },
+  "a": {
+   "ur": "Gemini se free photo editing, ChatGPT se professional CV, notes, assignment samajhna aur script likhna — sab free version se ho sakta hai. Is site par har tool ki alag Urdu guide maujood hai.",
+   "en": "Free photo editing with Gemini, and a professional CV, notes, understanding assignments and script writing with ChatGPT — all of this can be done with the free versions. This site has a separate guide for every tool."
+  },
+  "home": false
+ },
+ {
+  "id": "faq5",
+  "q": {
+   "ur": "Laptop slow hai — naya lene se pehle kya try karein?",
+   "en": "Your laptop is slow — what should you try before buying a new one?"
+  },
+  "a": {
+   "ur": "Startup apps band karein, C Drive mein 20GB khali rakhein, fazool software delete karein, Windows Update mukammal karein. Phir bhi slow ho to sirf SSD lagane se purana laptop naye jaisa tez ho jata hai.",
+   "en": "Turn off startup apps, keep 20GB free in the C Drive, delete useless software and complete Windows Update. If it is still slow, just installing an SSD makes an old laptop fast like new."
+  },
+  "home": true
+ },
+ {
+  "id": "faq6",
+  "q": {
+   "ur": "Mobile ki storage full ho to ahem apps delete kiye baghair jagah kaise khali karein?",
+   "en": "If your mobile storage is full, how do you free up space without deleting important apps?"
+  },
+  "a": {
+   "ur": "File Manager ka Auto Clean chalain, bari apps ka sirf cache clear karein, duplicate files delete karein aur WhatsApp ki purani bheji/aayi hui videos saaf karein. Backup ke baad hi Google Photos ka Free Up Space istemal karein.",
+   "en": "Run the File Manager's Auto Clean, clear only the cache of big apps, delete duplicate files and clean old sent and received WhatsApp videos. Use Google Photos' Free Up Space only after taking a backup."
+  },
+  "home": false
+ },
+ {
+  "id": "faq7",
+  "q": {
+   "ur": "DigiSkills par free online courses kaise lein — register se enrollment tak?",
+   "en": "How do you take free online courses on DigiSkills — from registration to enrollment?"
+  },
+  "a": {
+   "ur": "Sab se pehle <b>digiskills.pk</b> (.pk wali sahi website) par ja kar Sign Up karein — first name, last name, phone number, Gmail aur password bharein. Phir Sign In karke Gmail par aaya verification message verify karein. Us ke baad LMS (lms.digiskills.pk) par login karke Home dashboard se Courses Enrollment mein jayein, 2 courses select karein, aur har course ki 5–6 MCQs wali chhoti assessment mukammal karein — enrollment confirm ho jayegi. Poora tareeqa upar walay <b>DigiSkills Free Courses</b> article mein step-by-step tasveeron ke saath hai.",
+   "en": "First go to <b>digiskills.pk</b> (the correct .pk website) and Sign Up — enter your first name, last name, phone number, Gmail and password. Then Sign In and verify the verification message that arrives on your Gmail. After that, log in to the LMS (lms.digiskills.pk), go from the Home dashboard to Courses Enrollment, select 2 courses and complete each course's small 5–6 MCQ assessment — your enrollment will be confirmed. The complete method, with step-by-step pictures, is in the <b>DigiSkills Free Courses</b> article above."
+  },
+  "home": true,
+  "aShort": {
+   "ur": "Sab se pehle <b>digiskills.pk</b> (.pk wali sahi website) par ja kar Sign Up karein — first name, last name, phone number, Gmail aur password bharein. Phir Sign In karke Gmail par aaya verification message verify karein.",
+   "en": "First go to <b>digiskills.pk</b> (the correct .pk website) and Sign Up — enter your first name, last name, phone number, Gmail and password. Then Sign In and verify the verification message that arrives on your Gmail."
+  }
+ },
+ {
+  "id": "faq8",
+  "q": {
+   "ur": "November 2026 mein Pakistan mein kaun se latest mobiles officially launch hue?",
+   "en": "Which latest mobiles officially launched in Pakistan in November 2026?"
+  },
+  "a": {
+   "ur": "November 2026 mein 8 mobiles officially launch hue: <b>Oppo A7 Pro</b> (30 Nov, Rs 139,999; 256GB Rs 159,999), <b>Motorola Edge 70 Pro</b> (21 Nov, Rs 174,999), <b>Samsung Galaxy A08</b> (21 Nov, Rs 55,999), <b>Samsung Galaxy A18</b> (21 Nov, Rs 99,999), <b>Honor X9e Pro</b> (28 Nov, Rs 154,999 — 11,000mAh battery), <b>Motorola Moto G47</b> (17 Nov, Rs 75,999), aur <b>nubia Neo 5 Max</b> (Rs 99,999, 8GB/256GB) aur <b>Neo 5 Pro</b> (Rs 119,999, 12GB/256GB) jin ki sale 2 November 2026 se shuru hui. Qeematein 29 November 2026 ke hisaab se hain aur badal sakti hain. Har mobile ki tafseel, features aur tasveer upar walay <b>Latest Mobiles November 2026</b> article mein hai. Jo phones sirf global market mein aaye hain, wo abhi Pakistan mein launch nahi hue — un par advance na dein.",
+   "en": "In November 2026, 8 mobiles officially launched: <b>Oppo A7 Pro</b> (30 Nov, Rs 139,999; 256GB Rs 159,999), <b>Motorola Edge 70 Pro</b> (21 Nov, Rs 174,999), <b>Samsung Galaxy A08</b> (21 Nov, Rs 55,999), <b>Samsung Galaxy A18</b> (21 Nov, Rs 99,999), <b>Honor X9e Pro</b> (28 Nov, Rs 154,999 — 11,000mAh battery), <b>Motorola Moto G47</b> (17 Nov, Rs 75,999), and <b>nubia Neo 5 Max</b> (Rs 99,999, 8GB/256GB) and <b>Neo 5 Pro</b> (Rs 119,999, 12GB/256GB), whose sale started on 2 November 2026. Prices are as of 29 November 2026 and can change. Every phone's details, features and picture are in the <b>Latest Mobiles November 2026</b> article above. Phones that only launched in the global market have not launched in Pakistan yet — do not pay any advance for them."
+  },
+  "home": false
+ },
+ {
+  "id": "faq9",
+  "q": {
+   "ur": "Mobile ki battery jaldi khatam kyun hoti hai — fast battery drain ki wajah kya hai?",
+   "en": "Why does a mobile battery drain fast — what causes fast battery drain?"
+  },
+  "a": {
+   "ur": "Fast battery drain ki 7 aam wajah hain: screen ki zyada brightness, kamzor network signal, bohat zyada notifications, background mein chalti apps, purana software, kharab ya low-quality charger, aur purani ghisi hui battery. Phone istemal na karne par bhi battery background apps, kamzor signal aur location ki wajah se khatam hoti rehti hai. Kaun si app sab se zyada battery kha rahi hai, ye Settings → Battery mein nazar aata hai. Har wajah ka asaan hal — Roman Urdu aur English dono mein — upar walay <b>Mobile Ki Battery Jaldi Khatam Ho Rahi Hai? 7 Aam Wajah Aur Asaan Hal</b> article mein hai.",
+   "en": "There are 7 common causes of fast battery drain: high screen brightness, a weak network signal, too many notifications, apps running in the background, old software, a faulty or low-quality charger, and an old, worn-out battery. Even when the phone is not in use, the battery keeps draining because of background apps, weak signal and location. Which app is eating the most battery can be seen in Settings → Battery. The easy fix for every cause — in both Roman Urdu and English — is in the <b>Fast Battery Drain: 7 Common Causes and Easy Solutions</b> article above."
+  },
+  "home": true
+ },
+ {
+  "id": "faq10",
+  "q": {
+   "ur": "Kya Muse AI Pakistan mein launch ho gaya hai?",
+   "en": "Has Muse AI launched in Pakistan — and what is the truth about the 1B token codes?"
+  },
+  "a": {
+   "ur": "Nahi — 29 November 2026 tak Muse AI Pakistan mein officially launch nahi hua aur Pakistan ke liye koi date announce nahi hui. Sirf official sources istemal karein. Jo posts badlay mein paisay, OTP ya password mangti hain, wo scam hain. Poori guide <b>Muse AI Kya Hai? Meta Ka Personal AI Agent</b> walay Featured article mein parhein.",
+   "en": "No — as of 29 November 2026, Muse AI has not officially launched in Pakistan and no date for Pakistan has been announced. Use only official sources. Posts that ask for money, an OTP or a password in return are scams. Read the full guide in the <b>Muse AI</b> Featured article above."
+  },
+  "home": false
+ },
+ {
+  "id": "faq12",
+  "q": {
+   "ur": "Bijli ka bill online kaise check karein?",
+   "en": "How do I check my electricity bill online?"
+  },
+  "a": {
+   "ur": "Bill par 14-digit reference number se 8118 par SMS karein ya <a href=\"/electricity-bill-calculator/\">is calculator</a> se units ka bill nikalein.",
+   "en": "SMS your bill's 14-digit reference number to 8118, or calculate the bill from your units with <a href=\"/electricity-bill-calculator/\">this calculator</a>."
+  },
+  "home": false
+ }
+]

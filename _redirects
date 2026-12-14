@@ -1,0 +1,32 @@
+# Phase 9: pagination canonicalisation.
+/articles/page/1 /articles/ 301
+/articles/page/1/ /articles/ 301
+# Phase 4: legacy GSC 404 slugs -> closest current pages.
+/vivo-y28-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/vivo-y28-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/samsung-a15-5g-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/samsung-a15-5g-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/iphone-13-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/iphone-13-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/redmi-note-14-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/redmi-note-14-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/redmi-note-14-pro-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/redmi-note-14-pro-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/tecno-spark-30c-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/tecno-spark-30c-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/realme-c75-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/realme-c75-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/infinix-hot-50i-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/infinix-hot-50i-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/iphone-13-mini-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/iphone-13-mini-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/iphone-12-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/iphone-12-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/iphone-11-price-pakistan-specs-camera-battery-review-urdu /mobile-prices/ 301
+/iphone-11-price-pakistan-specs-camera-battery-review-urdu/ /mobile-prices/ 301
+/mobile-garam-kyun-hota-hai-wajah-solutions-urdu /smartphone-overheating-causes-and-solutions/ 301
+/mobile-garam-kyun-hota-hai-wajah-solutions-urdu/ /smartphone-overheating-causes-and-solutions/ 301
+/about-us /about/ 301
+/about-us/ /about/ 301
+/terms-of-service /terms-and-conditions/ 301
+/terms-of-service/ /terms-and-conditions/ 301

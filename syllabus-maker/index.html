@@ -18,26 +18,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#010308" />
-<title>School Syllabus Maker Online Free — Syllabus Banayein</title>
+<title>Syllabus Maker Free — Class Syllabus A4 Mein Banayein</title>
 <link rel="canonical" href="https://techbysirkashif.com/syllabus-maker/" />
-<meta name="description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein. Urdu Nastaliq + English, school logo, PDF aur Word download." />
+<meta name="description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein aur print karein. Teachers ke liye asaan tool." />
 <meta name="author" content="Sir Kashif" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="googlebot" content="index, follow" />
-<meta name="language" content="Urdu" />
-<meta name="geo.region" content="PK" />
-<meta name="geo.placename" content="Pakistan" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Tech by Sir Kashif" />
-<meta property="og:locale" content="ur_PK" />
-<meta property="og:title" content="School Syllabus Maker Online Free — Syllabus Banayein" />
-<meta property="og:description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein. Urdu Nastaliq + English, school logo, PDF aur Word download." />
-<meta property="og:image" content="https://techbysirkashif.com/assets/ai-brain-hero.jpg" />
+<meta property="og:locale" content="en_PK" />
+<meta property="og:title" content="Syllabus Maker Free — Class Syllabus A4 Mein Banayein" />
+<meta property="og:description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein aur print karein. Teachers ke liye asaan tool." />
+<meta property="og:image" content="https://techbysirkashif.com/assets/og-home.jpg" />
 <meta property="og:url" content="https://techbysirkashif.com/syllabus-maker/" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="School Syllabus Maker Online Free — Syllabus Banayein" />
-<meta name="twitter:description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein. Urdu Nastaliq + English, school logo, PDF aur Word download." />
-<meta name="twitter:image" content="https://techbysirkashif.com/assets/ai-brain-icon.jpg" />
+<meta name="twitter:title" content="Syllabus Maker Free — Class Syllabus A4 Mein Banayein" />
+<meta name="twitter:description" content="Free school syllabus maker online — subject-wise class syllabus A4 format mein banayein aur print karein. Teachers ke liye asaan tool." />
+<meta name="twitter:image" content="https://techbysirkashif.com/assets/og-home.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -156,9 +152,9 @@ footer nav a{font-size:.88rem}
 <body>
 <header class="site"><div class="wrap">
   <div class="nav">
-  <a class="logo" href="/"><span class="logo-mark"><img src="/assets/ai-brain-icon.jpg" alt="Tech by Sir Kashif icon" width="48" height="48" /></span><span><b>Tech by Sir Kashif</b><span class="sub">Mobile • AI • Help Guides</span></span></a>
+  <a class="logo" href="/"><span class="logo-mark"><img loading="lazy" src="/assets/ai-brain-icon-96.webp" alt="Tech by Sir Kashif icon" width="48" height="48" /></span><span><b>Tech by Sir Kashif</b><span class="sub">Mobile • AI • Help Guides</span></span></a>
     <nav class="navlinks" aria-label="Main menu">
-      <a href="/">Home</a><a href="/#prices">Mobile Prices</a><a href="/tools/" class="active">Tools</a><a href="/#cat-h">Categories</a><a href="/about/">About</a>
+      <a href="/">Home</a><a href="/mobile-prices/">Mobile Prices</a><a href="/tools/" class="active">Tools</a><a href="/categories/">Categories</a><a href="/about/">About</a>
     </nav>
   </div>
 </div></header>
@@ -237,6 +233,10 @@ footer nav a{font-size:.88rem}
   .brand h1{font-size:19px; margin:0; line-height:1.15; letter-spacing:-.01em}
   .brand p{margin:1px 0 0; font-size:12.5px; color:var(--muted)}
   .actions{display:flex; gap:8px; flex-wrap:wrap}
+  .action-bar{display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 10px}
+  .action-bar .btn{min-height:40px; padding:8px 12px; font-size:13.5px}
+  .action-bar .btn svg{width:15px; height:15px}
+  @media (max-width:640px){.action-bar .btn{flex:1 1 30%; justify-content:center; padding:8px 6px; font-size:13px}}
   .btn{
     min-height:44px; padding:9px 16px; border-radius:11px;
     border:1px solid var(--line); background:var(--panel); color:var(--ink);
@@ -248,6 +248,18 @@ footer nav a{font-size:.88rem}
   .btn.primary:hover{filter:brightness(1.07)}
   .btn[disabled]{opacity:.55; cursor:wait}
   .btn svg{flex:0 0 auto}
+  .save-panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0 4px}
+  .save-panel h3{margin:0 0 8px;font-size:15px}
+  .save-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .save-row input[type=text]{flex:1 1 180px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:var(--field);color:var(--ink)}
+  .save-list{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:240px;overflow:auto}
+  .save-item{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:7px 10px;flex-wrap:wrap}
+  .save-item .sv-name{font-weight:700;font-size:14px;flex:1 1 140px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .save-item .sv-date{font-size:12px;color:var(--muted)}
+  .save-empty{font-size:13px;color:var(--muted);padding:6px 2px}
+  .save-note{font-size:12px;color:var(--muted);margin-top:8px}
+  .btn.armed{background:var(--danger)!important;color:#fff!important;border-color:var(--danger)!important}
+  .btn.sm{min-height:36px;padding:6px 12px;font-size:13.5px}
 
   /* mobile view switch */
   .viewswitch{display:none}
@@ -610,20 +622,6 @@ footer nav a{font-size:.88rem}
         &lt;p&gt;Enter the subject-wise syllabus, then print or download&lt;/p&gt;
       &lt;/div&gt;
     &lt;/div&gt;
-    &lt;nav class=&quot;actions&quot; aria-label=&quot;Download options&quot;&gt;
-      &lt;button class=&quot;btn&quot; id=&quot;btn-print&quot; type=&quot;button&quot;&gt;
-        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M6 9V2h12v7&quot;/&gt;&lt;path d=&quot;M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2&quot;/&gt;&lt;rect x=&quot;6&quot; y=&quot;14&quot; width=&quot;12&quot; height=&quot;8&quot;/&gt;&lt;/svg&gt;
-        Print View
-      &lt;/button&gt;
-      &lt;button class=&quot;btn primary&quot; id=&quot;btn-pdf&quot; type=&quot;button&quot; data-download=&quot;pdf&quot;&gt;
-        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4&quot;/&gt;&lt;path d=&quot;M7 10l5 5 5-5M12 15V3&quot;/&gt;&lt;/svg&gt;
-        &lt;span&gt;Download PDF&lt;/span&gt;
-      &lt;/button&gt;
-      &lt;button class=&quot;btn&quot; id=&quot;btn-word&quot; type=&quot;button&quot; data-download=&quot;word&quot;&gt;
-        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z&quot;/&gt;&lt;path d=&quot;M14 2v6h6M9 13l1.5 5L12 13l1.5 5L15 13&quot;/&gt;&lt;/svg&gt;
-        &lt;span&gt;Download Word&lt;/span&gt;
-      &lt;/button&gt;
-    &lt;/nav&gt;
   &lt;/div&gt;
   &lt;div class=&quot;viewswitch&quot; role=&quot;group&quot; aria-label=&quot;Switch view&quot;&gt;
     &lt;button type=&quot;button&quot; id=&quot;view-edit&quot; aria-pressed=&quot;true&quot;&gt;✎&amp;nbsp; Edit Data&lt;/button&gt;
@@ -692,12 +690,43 @@ footer nav a{font-size:.88rem}
       &lt;/div&gt;
     &lt;/div&gt;
 
+    &lt;div class=&quot;action-bar&quot; role=&quot;group&quot; aria-label=&quot;Syllabus save, download and options&quot;&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-save&quot; type=&quot;button&quot;&gt;Save Karein&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-saved&quot; type=&quot;button&quot;&gt;Save Shuda &lt;span id=&quot;save-count&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-print&quot; type=&quot;button&quot;&gt;
+        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M6 9V2h12v7&quot;/&gt;&lt;path d=&quot;M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2&quot;/&gt;&lt;rect x=&quot;6&quot; y=&quot;14&quot; width=&quot;12&quot; height=&quot;8&quot;/&gt;&lt;/svg&gt;
+        Print View
+      &lt;/button&gt;
+      &lt;button class=&quot;btn primary&quot; id=&quot;btn-pdf&quot; type=&quot;button&quot; data-download=&quot;pdf&quot;&gt;
+        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4&quot;/&gt;&lt;path d=&quot;M7 10l5 5 5-5M12 15V3&quot;/&gt;&lt;/svg&gt;
+        &lt;span&gt;Download PDF&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-word&quot; type=&quot;button&quot; data-download=&quot;word&quot;&gt;
+        &lt;svg width=&quot;17&quot; height=&quot;17&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z&quot;/&gt;&lt;path d=&quot;M14 2v6h6M9 13l1.5 5L12 13l1.5 5L15 13&quot;/&gt;&lt;/svg&gt;
+        &lt;span&gt;Download Word&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-reset&quot; type=&quot;button&quot;&gt;Restore Sample&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;btn-clear&quot; type=&quot;button&quot; style=&quot;color:var(--danger);font-weight:700&quot;&gt;Clear Data&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;save-panel&quot; id=&quot;save-panel&quot; style=&quot;display:none&quot;&gt;
+      &lt;h3&gt;Save Shuda Syllabus / Saved&lt;/h3&gt;
+      &lt;div class=&quot;save-row&quot; id=&quot;save-row&quot; style=&quot;display:none&quot;&gt;
+        &lt;input type=&quot;text&quot; id=&quot;save-name&quot; maxlength=&quot;80&quot; placeholder=&quot;Syllabus ka naam / Name&quot;&gt;
+        &lt;button class=&quot;btn sm&quot; id=&quot;save-do&quot; type=&quot;button&quot;&gt;Save Karein&lt;/button&gt;
+        &lt;button class=&quot;btn sm&quot; id=&quot;save-cancel&quot; type=&quot;button&quot;&gt;Cancel&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;save-list&quot; id=&quot;save-list&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;save-row&quot; style=&quot;margin-top:10px&quot;&gt;
+        &lt;button class=&quot;btn sm&quot; id=&quot;save-backup-dl&quot; type=&quot;button&quot;&gt;Backup Download Karein&lt;/button&gt;
+        &lt;button class=&quot;btn sm&quot; id=&quot;save-backup-up&quot; type=&quot;button&quot;&gt;Backup Se Wapas Layein&lt;/button&gt;
+        &lt;input type=&quot;file&quot; id=&quot;save-backup-file&quot; accept=&quot;.json,application/json&quot; style=&quot;display:none&quot;&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;save-note&quot;&gt;Saves isi browser mein rehte hain — browser data clear karne se mit jayenge. Backup file se saves doosre computer par bhi le ja sakte hain aur browser clear hone par wapas aa sakte hain. / Saves stay in this browser; clearing browser data removes them — a backup file lets you move saves to another computer and restore them.&lt;/div&gt;
+    &lt;/div&gt;
     &lt;div class=&quot;col-head&quot;&gt;
       &lt;h2&gt;2. Subject Syllabus&lt;/h2&gt;
       &lt;span id=&quot;subject-count&quot;&gt;&lt;/span&gt;
       &lt;span class=&quot;spacer&quot;&gt;&lt;/span&gt;
-      &lt;button type=&quot;button&quot; class=&quot;link-btn&quot; id=&quot;btn-clear&quot; style=&quot;color:var(--danger);font-weight:700&quot;&gt;Clear Data&lt;/button&gt;
-      &lt;button type=&quot;button&quot; class=&quot;link-btn&quot; id=&quot;btn-reset&quot;&gt;Restore Sample&lt;/button&gt;
     &lt;/div&gt;
 
     &lt;div id=&quot;subjects&quot;&gt;&lt;/div&gt;
@@ -802,6 +831,171 @@ footer nav a{font-size:.88rem}
   };
 
   var $ = function(id){ return document.getElementById(id); };
+
+  /* ---------- autosave + saved library ---------- */
+  var AUTO_KEY = &quot;tbsr-syllabus-v1&quot;, SAVES_KEY = &quot;tbsr-syllabus-saves-v1&quot;, SAVES_MAX = 30;
+  var autoReady = false, autoT = null;
+  function scheduleAuto(){
+    if (!autoReady) return;
+    clearTimeout(autoT);
+    autoT = setTimeout(function(){
+      try { localStorage.setItem(AUTO_KEY, snapshot()); }
+      catch (e) {
+        try { var s = JSON.parse(snapshot()); s.logo = null; localStorage.setItem(AUTO_KEY, JSON.stringify(s)); } catch (e2) {}
+      }
+    }, 400);
+  }
+  function applySyllabus(s){
+    if (!s) return;
+    state.school = s.school || &quot;&quot;; state.exam = s.exam || &quot;&quot;; state.grade = s.grade || &quot;&quot;;
+    state.logo = s.logo || null;
+    state.footer = s.footer || &quot;&quot;;
+    state.logoSize = s.logoSize || DEFAULTS.logoSize;
+    state.logoPos = s.logoPos || DEFAULTS.logoPos;
+    state.titleSize = s.titleSize || DEFAULTS.titleSize;
+    state.subjects = (s.subjects &amp;&amp; s.subjects.length ? s.subjects : [{ name:&quot;&quot;, text:&quot;&quot; }]).map(function(x){ return { name:x.name || &quot;&quot;, text:x.text || &quot;&quot; }; });
+    syncHeaderInputs(); renderEditor(); renderPreview();
+  }
+  function loadSaves(){ try { var a = JSON.parse(localStorage.getItem(SAVES_KEY) || &quot;[]&quot;); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function storeSaves(a){
+    try { localStorage.setItem(SAVES_KEY, JSON.stringify(a)); return true; }
+    catch (e) {
+      try { var c = JSON.parse(JSON.stringify(a)); c.forEach(function(s){ if (s.state) s.state.logo = null; }); localStorage.setItem(SAVES_KEY, JSON.stringify(c)); return &quot;nologo&quot;; }
+      catch (e2) { return false; }
+    }
+  }
+  var MON = [&quot;Jan&quot;,&quot;Feb&quot;,&quot;Mar&quot;,&quot;Apr&quot;,&quot;May&quot;,&quot;Jun&quot;,&quot;Jul&quot;,&quot;Aug&quot;,&quot;Sep&quot;,&quot;Oct&quot;,&quot;Nov&quot;,&quot;Dec&quot;];
+  function fmtSaveDate(ts){ var d = new Date(ts); if (isNaN(d)) return &quot;&quot;; var h = d.getHours(), ap = h &gt;= 12 ? &quot;PM&quot; : &quot;AM&quot;; h = h % 12 || 12; var mm = (&quot;0&quot; + d.getMinutes()).slice(-2); return d.getDate() + &quot; &quot; + MON[d.getMonth()] + &quot; &quot; + d.getFullYear() + &quot;, &quot; + h + &quot;:&quot; + mm + &quot; &quot; + ap; }
+  function suggestedName(){ var ex = (state.exam || &quot;Syllabus&quot;).trim(), gr = (state.grade || &quot;&quot;).trim(); var d = new Date(); return ex + (gr ? &quot; &quot; + gr : &quot;&quot;) + &quot; — &quot; + d.getDate() + &quot; &quot; + MON[d.getMonth()]; }
+  function updateSaveCount(){ var n = loadSaves().length; var el = $(&quot;save-count&quot;); if (el) el.textContent = n ? &quot;(&quot; + n + &quot;)&quot; : &quot;&quot;; }
+  var armedOpen = null, armedDel = null, saveArmed = false;
+  function renderSaveList(){
+    var list = $(&quot;save-list&quot;); var saves = loadSaves(); updateSaveCount();
+    if (!saves.length){ list.innerHTML = &#x27;&lt;div class=&quot;save-empty&quot;&gt;Abhi koi syllabus save nahi hai. Upar Save Karein dabayein. / No saved items yet.&lt;/div&gt;&#x27;; return; }
+    list.innerHTML = &quot;&quot;;
+    saves.forEach(function(sv){
+      var row = document.createElement(&quot;div&quot;); row.className = &quot;save-item&quot;;
+      var nm = document.createElement(&quot;span&quot;); nm.className = &quot;sv-name&quot;; nm.textContent = sv.name; nm.title = sv.name;
+      var dt = document.createElement(&quot;span&quot;); dt.className = &quot;sv-date&quot;; dt.textContent = fmtSaveDate(sv.savedAt);
+      var ob = document.createElement(&quot;button&quot;); ob.type = &quot;button&quot;; ob.className = &quot;btn sm&quot; + (armedOpen === sv.id ? &quot; armed&quot; : &quot;&quot;);
+      ob.textContent = armedOpen === sv.id ? &quot;Phir dabayein — Kholein&quot; : &quot;Kholein&quot;; ob.title = &quot;Open&quot;;
+      ob.addEventListener(&quot;click&quot;, function(){
+        if (armedOpen !== sv.id){ armedOpen = sv.id; armedDel = null; renderSaveList(); showToast(&quot;Mojooda syllabus badal jayega — kholne ke liye phir Kholein dabayein.&quot;, snapshot()); setTimeout(function(){ if (armedOpen === sv.id){ armedOpen = null; renderSaveList(); } }, 4000); return; }
+        armedOpen = null;
+        var cur = loadSaves().filter(function(x){ return x.id === sv.id; })[0];
+        if (!cur){ renderSaveList(); return; }
+        applySyllabus(JSON.parse(JSON.stringify(cur.state)));
+        showToast(&#x27;&quot;&#x27; + cur.name + &#x27;&quot; khul gaya hai.&#x27;, null);
+        renderSaveList();
+      });
+      var db = document.createElement(&quot;button&quot;); db.type = &quot;button&quot;; db.className = &quot;btn sm&quot; + (armedDel === sv.id ? &quot; armed&quot; : &quot;&quot;);
+      db.textContent = armedDel === sv.id ? &quot;Phir dabayein — Hataein&quot; : &quot;✕&quot;; db.title = &quot;Hataein / Delete&quot;;
+      db.addEventListener(&quot;click&quot;, function(){
+        if (armedDel !== sv.id){ armedDel = sv.id; armedOpen = null; renderSaveList(); setTimeout(function(){ if (armedDel === sv.id){ armedDel = null; renderSaveList(); } }, 4000); return; }
+        armedDel = null;
+        storeSaves(loadSaves().filter(function(x){ return x.id !== sv.id; }));
+        renderSaveList();
+        showToast(&quot;Save hata diya gaya.&quot;, null);
+      });
+      row.appendChild(nm); row.appendChild(dt); row.appendChild(ob); row.appendChild(db);
+      list.appendChild(row);
+    });
+  }
+  function openSavePanel(saveMode){
+    $(&quot;save-panel&quot;).style.display = &quot;block&quot;;
+    $(&quot;save-row&quot;).style.display = saveMode ? &quot;flex&quot; : &quot;none&quot;;
+    if (saveMode){ $(&quot;save-name&quot;).value = suggestedName(); saveArmed = false; var b = $(&quot;save-do&quot;); b.textContent = &quot;Save Karein&quot;; b.classList.remove(&quot;armed&quot;); setTimeout(function(){ $(&quot;save-name&quot;).focus(); $(&quot;save-name&quot;).select(); }, 50); }
+    renderSaveList();
+  }
+  $(&quot;btn-save&quot;).addEventListener(&quot;click&quot;, function(){ openSavePanel(true); });
+  $(&quot;btn-saved&quot;).addEventListener(&quot;click&quot;, function(){
+    var p = $(&quot;save-panel&quot;);
+    if (p.style.display !== &quot;none&quot; &amp;&amp; $(&quot;save-row&quot;).style.display === &quot;none&quot;) p.style.display = &quot;none&quot;;
+    else openSavePanel(false);
+  });
+  $(&quot;save-cancel&quot;).addEventListener(&quot;click&quot;, function(){ $(&quot;save-row&quot;).style.display = &quot;none&quot;; saveArmed = false; });
+  $(&quot;save-do&quot;).addEventListener(&quot;click&quot;, function(){
+    var name = ($(&quot;save-name&quot;).value || &quot;&quot;).trim() || suggestedName();
+    var saves = loadSaves(); var idx = -1;
+    saves.forEach(function(s, i){ if (s.name.toLowerCase() === name.toLowerCase()) idx = i; });
+    if (idx &gt;= 0 &amp;&amp; !saveArmed){ saveArmed = true; this.textContent = &quot;Phir dabayein — purana badal jayega&quot;; this.classList.add(&quot;armed&quot;); setTimeout(function(){ saveArmed = false; var b = $(&quot;save-do&quot;); b.textContent = &quot;Save Karein&quot;; b.classList.remove(&quot;armed&quot;); }, 4000); return; }
+    if (idx &lt; 0 &amp;&amp; saves.length &gt;= SAVES_MAX){ showToast(SAVES_MAX + &quot; saves mukammal hain — pehle koi purana save hataein.&quot;, null); return; }
+    saveArmed = false; this.textContent = &quot;Save Karein&quot;; this.classList.remove(&quot;armed&quot;);
+    var entry = { id: idx &gt;= 0 ? saves[idx].id : &quot;sv&quot; + Date.now() + &quot;_&quot; + Math.floor(Math.random() * 1e6), name: name, savedAt: Date.now(), state: JSON.parse(snapshot()) };
+    if (idx &gt;= 0) saves[idx] = entry; else saves.unshift(entry);
+    var r = storeSaves(saves);
+    if (r === false){ showToast(&quot;Save nahi ho saka — browser storage full hai. Kuch purane saves hataein.&quot;, null); return; }
+    $(&quot;save-row&quot;).style.display = &quot;none&quot;;
+    renderSaveList();
+    showToast(&#x27;&quot;&#x27; + name + &#x27;&quot; save ho gaya hai.&#x27; + (r === &quot;nologo&quot; ? &quot; (Logo storage ki wajah se save nahi hua.)&quot; : &quot;&quot;), null);
+  });
+
+  /* ---------- saves backup export/import ---------- */
+  function backupFilename(){ var d = new Date(); function p(n){ return (&quot;0&quot; + n).slice(-2); } return &quot;syllabus-maker-saves-backup-&quot; + d.getFullYear() + &quot;-&quot; + p(d.getMonth() + 1) + &quot;-&quot; + p(d.getDate()) + &quot;.json&quot;; }
+  function cleanSaveEntry(s){
+    if (!s || typeof s !== &quot;object&quot;) return null;
+    if (typeof s.name !== &quot;string&quot; || !s.name.trim()) return null;
+    var st = s.state; if (!st || typeof st !== &quot;object&quot;) return null;
+    if (!Array.isArray(st.subjects)) return null;
+    var subs = st.subjects.filter(function(x){ return x &amp;&amp; typeof x === &quot;object&quot;; }).map(function(x){ return { name: typeof x.name === &quot;string&quot; ? x.name : &quot;&quot;, text: typeof x.text === &quot;string&quot; ? x.text : &quot;&quot; }; });
+    if (!subs.length) return null;
+    function str(v){ return (typeof v === &quot;string&quot; || typeof v === &quot;number&quot;) ? String(v) : &quot;&quot;; }
+    var clean = { school:str(st.school), exam:str(st.exam), grade:str(st.grade), logo:(typeof st.logo === &quot;string&quot; &amp;&amp; st.logo ? st.logo : null), footer:str(st.footer), logoSize:str(st.logoSize), logoPos:str(st.logoPos), titleSize:str(st.titleSize), subjects:subs };
+    var ts = (typeof s.savedAt === &quot;number&quot; &amp;&amp; isFinite(s.savedAt) &amp;&amp; s.savedAt &gt; 0) ? s.savedAt : Date.now();
+    return { name:s.name.trim().slice(0, 80), savedAt:ts, state:clean };
+  }
+  function importBackupText(text){
+    var data;
+    try { data = JSON.parse(text); } catch (e) { showToast(&quot;Ye backup file sahi nahi hai (JSON kharab hai) — kuch import nahi hua.&quot;, null); return; }
+    if (!data || typeof data !== &quot;object&quot; || !Array.isArray(data.saves)) { showToast(&quot;Ye backup file sahi nahi hai — kuch import nahi hua.&quot;, null); return; }
+    if (data.app !== &quot;syllabus-maker&quot;) { showToast(&quot;Ye file Syllabus Maker ki backup nahi hai — kuch import nahi hua.&quot;, null); return; }
+    var existing = loadSaves();
+    var room = Math.max(0, SAVES_MAX - existing.length);
+    var names = {}; existing.forEach(function(s){ names[String(s.name || &quot;&quot;).toLowerCase()] = 1; });
+    var toAdd = [], skippedInvalid = 0, skippedCap = 0;
+    data.saves.forEach(function(s){
+      var clean = cleanSaveEntry(s);
+      if (!clean) { skippedInvalid++; return; }
+      if (toAdd.length &gt;= room) { skippedCap++; return; }
+      var nm = clean.name;
+      if (names[nm.toLowerCase()]) { var base = nm + &quot; (wapas laya gaya)&quot;; nm = base; var k = 2; while (names[nm.toLowerCase()]) { nm = base + &quot; &quot; + k; k++; } }
+      names[nm.toLowerCase()] = 1;
+      toAdd.push({ id:&quot;sv&quot; + Date.now() + &quot;_&quot; + Math.floor(Math.random() * 1e6) + &quot;_&quot; + toAdd.length, name:nm, savedAt:clean.savedAt, state:clean.state });
+    });
+    if (!toAdd.length){
+      if (skippedCap &gt; 0) showToast(&quot;Saves ki had (&quot; + SAVES_MAX + &quot;) mukammal hai — koi save wapas nahi aaya. Pehle koi purana save hataein.&quot;, null);
+      else if (skippedInvalid &gt; 0) showToast(&quot;Backup file mein koi sahi save nahi mila — kuch import nahi hua.&quot;, null);
+      else showToast(&quot;Backup file mein koi save nahi hai — kuch import nahi hua.&quot;, null);
+      return;
+    }
+    var r = storeSaves(toAdd.concat(existing));
+    if (r === false){ showToast(&quot;Saves wapas nahi aa sake — browser storage full hai. Kuch purane saves hataein.&quot;, null); return; }
+    renderSaveList();
+    var msg = toAdd.length + &quot; save wapas aa gaye.&quot;;
+    if (skippedInvalid &gt; 0) msg += &quot; &quot; + skippedInvalid + &quot; kharab entries chor di gayein.&quot;;
+    if (skippedCap &gt; 0) msg += &quot; Had (&quot; + SAVES_MAX + &quot;) ki wajah se &quot; + skippedCap + &quot; nahi aaye.&quot;;
+    if (r === &quot;nologo&quot;) msg += &quot; (Logo storage ki wajah se save nahi hua.)&quot;;
+    showToast(msg, null);
+  }
+  $(&quot;save-backup-dl&quot;).addEventListener(&quot;click&quot;, function(){
+    var saves = loadSaves();
+    if (!saves.length){ showToast(&quot;Abhi koi save nahi hai — backup download karne ke liye pehle koi syllabus save karein.&quot;, null); return; }
+    var data = { app:&quot;syllabus-maker&quot;, version:1, exportedAt:new Date().toISOString(), saves:saves };
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type:&quot;application/json&quot; });
+    var a = document.createElement(&quot;a&quot;); a.href = URL.createObjectURL(blob); a.download = backupFilename();
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    showToast(&quot;Backup file download ho gayi hai — isay mehfooz jagah rakhein.&quot;, null);
+  });
+  $(&quot;save-backup-up&quot;).addEventListener(&quot;click&quot;, function(){ $(&quot;save-backup-file&quot;).click(); });
+  $(&quot;save-backup-file&quot;).addEventListener(&quot;change&quot;, function(){
+    var f = this.files &amp;&amp; this.files[0]; this.value = &quot;&quot;;
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function(){ importBackupText(String(r.result || &quot;&quot;)); };
+    r.onerror = function(){ showToast(&quot;Backup file parhi nahi ja saki — dobara koshish karein.&quot;, null); };
+    r.readAsText(f);
+  });
   var URDU_RE = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
 
   function esc(s){
@@ -839,6 +1033,7 @@ footer nav a{font-size:.88rem}
 
   /* ---------- preview ---------- */
   function renderPreview(){
+    scheduleAuto();
     var sheet = $(&quot;sheet&quot;);
     sheet.style.setProperty(&quot;--logo-size&quot;, state.logoSize + &quot;px&quot;);
     sheet.style.setProperty(&quot;--title-size&quot;, state.titleSize + &quot;px&quot;);
@@ -1676,9 +1871,26 @@ footer nav a{font-size:.88rem}
      Each step is isolated: if one fails on an older phone browser, the
      static preview already in the HTML stays visible instead of a blank
      page, and the remaining steps still run. */
+  var restoredAuto = false;
+  try {
+    var svAuto = JSON.parse(localStorage.getItem(AUTO_KEY) || &quot;null&quot;);
+    if (svAuto &amp;&amp; svAuto.subjects &amp;&amp; svAuto.subjects.length) {
+      state.school = svAuto.school || &quot;&quot;; state.exam = svAuto.exam || &quot;&quot;; state.grade = svAuto.grade || &quot;&quot;;
+      state.logo = svAuto.logo || null;
+      state.footer = svAuto.footer || &quot;&quot;;
+      state.logoSize = svAuto.logoSize || DEFAULTS.logoSize;
+      state.logoPos = svAuto.logoPos || DEFAULTS.logoPos;
+      state.titleSize = svAuto.titleSize || DEFAULTS.titleSize;
+      state.subjects = svAuto.subjects.map(function(x){ return { name:x.name || &quot;&quot;, text:x.text || &quot;&quot; }; });
+      restoredAuto = true;
+    }
+  } catch (e) {}
   try { syncHeaderInputs(); } catch (e) {}
   try { renderEditor(); } catch (e) {}
   try { renderPreview(); } catch (e) {}
+  autoReady = true;
+  updateSaveCount();
+  if (restoredAuto) setTimeout(function(){ showToast(&quot;Aap ka pichla syllabus wapas load ho gaya hai — naya shuru karne ke liye Clear Data dabayein.&quot;, null); }, 800);
 })();
 &lt;/script&gt;
 &lt;/body&gt;
@@ -1781,6 +1993,14 @@ footer nav a{font-size:.88rem}
 <a class="lp-tool-card" href="/percentage-calculator/"><h3 data-u="Board Percentage Calculator" data-e="Board Percentage Calculator">Board Percentage Calculator</h3><p data-u="Matric aur FSc marks ki percentage, grade aur division foran nikalein." data-e="Calculate Matric and FSc percentage, grade and division instantly.">Matric aur FSc marks ki percentage, grade aur division foran nikalein.</p></a>
 <a class="lp-tool-card" href="/cv-maker/"><h3 data-u="CV Maker" data-e="CV Maker">CV Maker</h3><p data-u="6 styles mein professional CV banayein — bilkul muft." data-e="Create a professional CV in 6 styles — completely free.">6 styles mein professional CV banayein — bilkul muft.</p></a>
 <a class="lp-tool-card" href="/age-calculator/"><h3 data-u="Age Calculator" data-e="Age Calculator">Age Calculator</h3><p data-u="Umar saal, mahine aur din mein foran nikalein." data-e="Calculate age in years, months and days instantly.">Umar saal, mahine aur din mein foran nikalein.</p></a>
+  </div>
+</section>
+
+<section class="lp-sec" aria-label="Related guides">
+  <h2 data-u="Mutaliqa Guides" data-e="Related Guides">Mutaliqa Guides</h2>
+  <div class="lp-tools">
+<a class="lp-tool-card" href="/9th-class-board-exam-time-management-schedule-2027/"><h3 data-u="9th Class Board Exam 2027: Paper Attempt Karne Ka Time Management Schedule — Har Subject Ka Time Table" data-e="9th Class Board Exam Paper Attempting Time Management Schedule 2027">9th Class Board Exam 2027: Paper Attempt Karne Ka Time Management Schedule — Har Subject Ka Time Table</h3><p data-u="9th class board exam 2027 mein har subject ka time table — Physics, Chemistry, Biology, Urdu, English, Maths, Islamiat, Computer aur Tarjuma-tul-Quran: MCQs, short aur long questions ke liye kitna waqt, behtareen tarteeb aur revision ka plan." data-e="9th class board exam 2027 time management: subject-wise time tables — MCQs, short and long questions, the best order and a revision plan.">9th class board exam 2027 mein har subject ka time table — Physics, Chemistry, Biology, Urdu, English, Maths, Islamiat, Computer aur Tarjuma-tul-Quran: MCQs, short aur long questions ke liye kitna waqt, behtareen tarteeb aur revision ka plan.</p></a>
+<a class="lp-tool-card" href="/matric-admission-schedule-2027-punjab-board/"><h3 data-u="Matric Admission Schedule 2027 — Punjab Board Ki Nayi Last Dates" data-e="Matric Admission Schedule 2027 — New Last Dates for Punjab Boards">Matric Admission Schedule 2027 — Punjab Board Ki Nayi Last Dates</h3><p data-u="Matric admission schedule 2027 Punjab board: single fee last date 21 Dec, double fee 28 Dec, triple fee 11 Jan. Class 10 exam 16 March 2027 se shuru." data-e="Matric admission schedule 2027 for Punjab boards: single fee last date 21 Dec, double fee 28 Dec, triple fee 11 Jan. Class 10 exams begin 16 March 2027.">Matric admission schedule 2027 Punjab board: single fee last date 21 Dec, double fee 28 Dec, triple fee 11 Jan. Class 10 exam 16 March 2027 se shuru.</p></a>
   </div>
 </section>
 
@@ -2088,12 +2308,12 @@ syncReaderPage();
 <footer><div class="wrap">
   <div style="max-width:520px"><b style="font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem">Tech by Sir Kashif</b><br><span style="display:inline-block;margin-top:6px;line-height:1.65" data-u="Mobile prices, honest reviews, free AI tools aur mobile/laptop ke masail ka asaan hal — Pakistan ka apna tech blog, sab kuch asaan Roman Urdu mein." data-e="Mobile prices, honest reviews, free AI tools and easy fixes for mobile and laptop problems — Pakistan's own tech blog, everything in simple Urdu and English.">Mobile prices, honest reviews, free AI tools aur mobile/laptop ke masail ka asaan hal — Pakistan ka apna tech blog, sab kuch asaan Roman Urdu mein.</span>
   <div style="margin-top:14px;display:flex;gap:7px;flex-wrap:wrap">
-    <a href="/#prices" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Mobile Prices</a>
+    <a href="/mobile-prices/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Mobile Prices</a>
     <a href="/tools/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Tools</a>
-    <a href="/#cat-h" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Categories</a>
-    <a href="/#faq" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">FAQ</a>
+    <a href="/categories/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Categories</a>
+    <a href="/faq/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">FAQ</a>
   </div></div>
-  <nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/#articles">Latest Articles</a><a href="/#prices">Mobile Prices</a><a href="/#faq">FAQ</a><a href="/">Home</a></nav>
+  <nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/articles/">Latest Articles</a><a href="/mobile-prices/">Mobile Prices</a><a href="/faq/">FAQ</a><a href="/">Home</a></nav>
   <div data-u="Qeematein December 2026 ki market ke hisaab se hain&lt;br&gt;aur change ho sakti hain. Khareedne se pehle&lt;br&gt;shop se confirm karein aur PTA approved check karein." data-e="Prices are according to the December 2026 market&lt;br&gt;and can change. Before buying, confirm at the&lt;br&gt;shop and check that it is PTA approved.">Qeematein December 2026 ki market ke hisaab se hain<br>aur change ho sakti hain. Khareedne se pehle<br>shop se confirm karein aur PTA approved check karein.</div>
 </div>
 </footer>

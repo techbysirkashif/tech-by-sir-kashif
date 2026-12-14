@@ -10,6 +10,7 @@
   Content-Type: text/html; charset=utf-8
 /favicon.ico
   Content-Type: image/x-icon
+  Cache-Control: public, max-age=2592000
 /assets/favicon-48.png
   Content-Type: image/png
 /assets/favicon-96.png
@@ -24,3 +25,57 @@
 /background-remover/*
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: credentialless
+
+https://preview.tech-by-sir-kashif.pages.dev/*
+  X-Robots-Tag: noindex
+https://:deployment.tech-by-sir-kashif.pages.dev/*
+  X-Robots-Tag: noindex
+https://tech-by-sir-kashif.pages.dev/*
+  X-Robots-Tag: noindex
+
+/assets/site.css
+  Content-Type: text/css; charset=utf-8
+/assets/home.js
+  Content-Type: text/javascript; charset=utf-8
+/assets/*.css
+  Content-Type: text/css; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*.js
+  Content-Type: text/javascript; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*.webp
+  Content-Type: image/webp
+  Cache-Control: public, max-age=2592000
+/assets/*.jpg
+  Content-Type: image/jpeg
+  Cache-Control: public, max-age=2592000
+/assets/*.png
+  Content-Type: image/png
+  Cache-Control: public, max-age=2592000
+/assets/*.ico
+  Content-Type: image/x-icon
+  Cache-Control: public, max-age=2592000
+/category/:slug/
+  Content-Type: text/html; charset=utf-8
+/category/:slug/index.html
+  Content-Type: text/html; charset=utf-8
+/categories/
+  Content-Type: text/html; charset=utf-8
+/categories/index.html
+  Content-Type: text/html; charset=utf-8
+/articles/
+  Content-Type: text/html; charset=utf-8
+/articles/index.html
+  Content-Type: text/html; charset=utf-8
+/articles/page/:n/
+  Content-Type: text/html; charset=utf-8
+/articles/page/:n/index.html
+  Content-Type: text/html; charset=utf-8
+/mobile-prices/
+  Content-Type: text/html; charset=utf-8
+/mobile-prices/index.html
+  Content-Type: text/html; charset=utf-8
+/faq/
+  Content-Type: text/html; charset=utf-8
+/faq/index.html
+  Content-Type: text/html; charset=utf-8

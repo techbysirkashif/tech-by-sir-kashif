@@ -1,0 +1,287 @@
+[
+ {
+  "key": "mobile",
+  "slug": "mobile-price-pakistan",
+  "title": {
+   "ur": "Mobile Price in Pakistan",
+   "en": "Mobile Price in Pakistan"
+  },
+  "tag": {
+   "ur": "",
+   "en": ""
+  },
+  "desc": {
+   "ur": "Infinix, Samsung, Xiaomi aur Vivo ki latest qeematein, honest review aur comparison — khareedne se pehle zaroor dekhein.",
+   "en": "The latest prices, honest reviews and comparisons of Infinix, Samsung, Xiaomi and Vivo — a must-check before you buy."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M12 18h.01\"/></svg>",
+  "count": 4,
+  "emoji": "📱"
+ },
+ {
+  "key": "launches",
+  "slug": "new-launches",
+  "title": {
+   "ur": "New Launches",
+   "en": "New Launches"
+  },
+  "tag": {
+   "ur": "Nayi Launches",
+   "en": "New Launches"
+  },
+  "desc": {
+   "ur": "December 2026 mein Pakistan mein launch hone wale latest mobiles — qeematein, features aur tasveerein.",
+   "en": "The latest mobiles launched in Pakistan in December 2026 — prices, features and pictures."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z\"/><path d=\"M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z\"/></svg>",
+  "count": 2,
+  "emoji": "🚀"
+ },
+ {
+  "key": "ai",
+  "slug": "ai-tools",
+  "title": {
+   "ur": "AI Tools",
+   "en": "AI Tools"
+  },
+  "tag": {
+   "ur": "AI Guides • Urdu Mein",
+   "en": "AI Guides • Step by Step"
+  },
+  "desc": {
+   "ur": "Students ke liye 5 free AI tools aur AI tool ka Pro plan free mein lene ke 7 legal tareeqe.",
+   "en": "5 free AI tools for students and 7 legal ways to get an AI tool's Pro plan free."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z\"/><path d=\"M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z\"/></svg>",
+  "count": 2,
+  "emoji": "🤖"
+ },
+ {
+  "key": "ai-photo",
+  "slug": "ai-photo-editing",
+  "title": {
+   "ur": "AI Photo Editing",
+   "en": "AI Photo Editing"
+  },
+  "tag": {
+   "ur": "AI Photo • Editing",
+   "en": "AI Photo • Editing"
+  },
+  "desc": {
+   "ur": "Gemini se photo banayein aur edit karein — free AI photo editing, step-by-step.",
+   "en": "Create and edit photos with Gemini — free AI photo editing, step by step."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><polyline points=\"21 15 16 10 5 21\"/></svg>",
+  "count": 2,
+  "emoji": "🖼️"
+ },
+ {
+  "key": "earning",
+  "slug": "online-earning",
+  "title": {
+   "ur": "Online Earning",
+   "en": "Online Earning"
+  },
+  "tag": {
+   "ur": "Online Kamai",
+   "en": "Online Earning"
+  },
+  "desc": {
+   "ur": "AI se online paise kaise kamayein aur DigiSkills se free courses — ghar baithe earning.",
+   "en": "How to earn money online with AI, plus free courses from DigiSkills — earn from home."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"23\"/><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/></svg>",
+  "count": 3,
+  "emoji": "💰"
+ },
+ {
+  "key": "ai-news",
+  "slug": "ai-news-trends",
+  "title": {
+   "ur": "AI News & Trends",
+   "en": "AI News & Trends"
+  },
+  "tag": {
+   "ur": "AI News • Trends",
+   "en": "AI News • Trends"
+  },
+  "desc": {
+   "ur": "Muse AI aur trending AI ka asar — nayi AI khabrein aur modern duniya par AI ka asar.",
+   "en": "Muse AI and the impact of trending AI — the latest AI news and AI's effect on the modern world."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\"/><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\"/></svg>",
+  "count": 2,
+  "emoji": "📰"
+ },
+ {
+  "key": "career",
+  "slug": "career-cv",
+  "title": {
+   "ur": "Career & CV",
+   "en": "Career & CV"
+  },
+  "tag": {
+   "ur": "Career • CV",
+   "en": "Career • CV"
+  },
+  "desc": {
+   "ur": "ChatGPT se professional CV banayein — naukri ke liye tayyar CV, step-by-step.",
+   "en": "Build a professional CV with ChatGPT — a job-ready CV, step by step."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"/><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/></svg>",
+  "count": 3,
+  "emoji": "💼"
+ },
+ {
+  "key": "edu",
+  "slug": "taleem-board-exams",
+  "title": {
+   "ur": "Taleem",
+   "en": "Education"
+  },
+  "tag": {
+   "ur": "Taleem • Board Exams",
+   "en": "Education • Board Exams"
+  },
+  "desc": {
+   "ur": "9th class board exam ki tayyari — paper attempt karne ka time management, har subject ka time table aur exam tips.",
+   "en": "9th class board exam preparation — paper attempting time management, every subject's time table and exam tips."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/></svg>",
+  "count": 3,
+  "emoji": "🎓"
+ },
+ {
+  "key": "battery",
+  "slug": "battery-charging",
+  "title": {
+   "ur": "Battery & Charging",
+   "en": "Battery & Charging"
+  },
+  "tag": {
+   "ur": "Battery • Charging",
+   "en": "Battery • Charging"
+  },
+  "desc": {
+   "ur": "Battery jaldi khatam? 8 settings aur 7 wajah — battery bachane ke asaan tareeqe.",
+   "en": "Battery draining fast? 8 settings and 7 causes — easy ways to save battery."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"1\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\" ry=\"2\"/><line x1=\"23\" y1=\"13\" x2=\"23\" y2=\"11\"/></svg>",
+  "count": 2,
+  "emoji": "🔋"
+ },
+ {
+  "key": "performance",
+  "slug": "mobile-performance",
+  "title": {
+   "ur": "Mobile Performance",
+   "en": "Mobile Performance"
+  },
+  "tag": {
+   "ur": "Speed • Storage",
+   "en": "Speed • Storage"
+  },
+  "desc": {
+   "ur": "Mobile hang ya storage full? Speed barhane aur jagah khali karne ke asaan hal.",
+   "en": "Phone hanging or storage full? Easy fixes to speed up your phone and free space."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg>",
+  "count": 3,
+  "emoji": "⚡"
+ },
+ {
+  "key": "laptop",
+  "slug": "laptop-help",
+  "title": {
+   "ur": "Laptop Help",
+   "en": "Laptop Help"
+  },
+  "tag": {
+   "ur": "Laptop • Speed",
+   "en": "Laptop • Speed"
+  },
+  "desc": {
+   "ur": "Laptop slow hai ya naya laptop/PC khareedna hai? Speed barhane ke tareeqe aur khareedne se pehle screen, battery aur RAM check karne ki guides.",
+   "en": "Laptop running slow, or buying a laptop/PC? Speed-up fixes plus pre-purchase checks for screen, battery and RAM — step by step."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"/><line x1=\"8\" y1=\"21\" x2=\"16\" y2=\"21\"/><line x1=\"12\" y1=\"17\" x2=\"12\" y2=\"21\"/></svg>",
+  "count": 4,
+  "emoji": "💻"
+ },
+ {
+  "key": "wifi",
+  "slug": "wifi-internet",
+  "title": {
+   "ur": "WiFi & Internet",
+   "en": "WiFi & Internet"
+  },
+  "tag": {
+   "ur": "WiFi • Internet",
+   "en": "WiFi • Internet"
+  },
+  "desc": {
+   "ur": "WiFi connect nahi ho raha ya signal kamzor? Internet ke masail ka poora hal.",
+   "en": "WiFi not connecting or weak signal? Complete fixes for internet problems."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.55a11 11 0 0 1 14.08 0\"/><path d=\"M1.42 9a16 16 0 0 1 21.16 0\"/><path d=\"M8.53 16.11a6 6 0 0 1 6.95 0\"/><line x1=\"12\" y1=\"20\" x2=\"12.01\" y2=\"20\"/></svg>",
+  "count": 2,
+  "emoji": "📶"
+ },
+ {
+  "key": "security",
+  "slug": "whatsapp-security",
+  "title": {
+   "ur": "WhatsApp & Security",
+   "en": "WhatsApp & Security"
+  },
+  "tag": {
+   "ur": "Security • WhatsApp",
+   "en": "Security • WhatsApp"
+  },
+  "desc": {
+   "ur": "WhatsApp account hack se kaise bachayein — two-step verification aur 5 asaan tareeqe.",
+   "en": "How to protect your WhatsApp account from hacking — two-step verification and 5 easy steps."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/></svg>",
+  "count": 4,
+  "emoji": "🔒"
+ },
+ {
+  "key": "screen",
+  "slug": "screen-touch",
+  "title": {
+   "ur": "Screen & Touch",
+   "en": "Screen & Touch"
+  },
+  "tag": {
+   "ur": "Screen • Touch",
+   "en": "Screen • Touch"
+  },
+  "desc": {
+   "ur": "Screen kharab ya touch kaam nahi kar raha? 5 masail aur asaan hal.",
+   "en": "Screen damaged or touch not working? 5 common issues and easy fixes."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M12 18h.01\"/></svg>",
+  "count": 3,
+  "emoji": "📲"
+ },
+ {
+  "key": "overheating",
+  "slug": "overheating",
+  "title": {
+   "ur": "Overheating",
+   "en": "Overheating"
+  },
+  "tag": {
+   "ur": "Heating • Safety",
+   "en": "Heating • Safety"
+  },
+  "desc": {
+   "ur": "Mobile garam kyun hota hai? Overheating ki 6 wajah aur asaan hal — battery safety ke saath.",
+   "en": "Why does your phone overheat? 6 causes and easy fixes — with battery safety."
+  },
+  "icon": "<svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z\"/></svg>",
+  "count": 2,
+  "emoji": "🌡️"
+ }
+]
