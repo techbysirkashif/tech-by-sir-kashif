@@ -24,6 +24,24 @@ SITE = 'https://techbysirkashif.com'
 def load(name):
     with open(os.path.join(ROOT, 'data', name), encoding='utf-8') as f: return json.load(f)
 def esc(s): return H.escape(str(s), quote=True)
+
+IMG_W = {}
+try:
+    IMG_W = load('img_widths.json')
+except Exception:
+    IMG_W = {}
+def srcset_attrs(image, sizes):
+    """Responsive srcset for card images: 640w variant + original (kept as largest)."""
+    if not image.endswith('.webp'):
+        return ''
+    base = image.rsplit('.', 1)[0]
+    var = base + '-640.webp'
+    if not os.path.exists(os.path.join(ROOT, var)):
+        return ''
+    w = IMG_W.get(os.path.basename(image), 1200)
+    var9 = base + '-900.webp'
+    mid = f'/{var9} 900w, ' if os.path.exists(os.path.join(ROOT, var9)) else ''
+    return f' srcset="/{var} 640w, {mid}/{image} {w}w" sizes="{sizes}"'
 def strip_tags(s): return re.sub(r'<[^>]+>', '', str(s))
 def plain(s): return re.sub(r'\s+', ' ', strip_tags(s)).strip()
 
@@ -70,7 +88,7 @@ def card(a):
     search = esc((a['title']['ur'] + ' ' + a['title']['en'] + ' ' + a['excerpt']['ur'] + ' ' +
                   a['catLabel']['ur'] + ' ' + ' '.join(a.get('keywords', []))).lower())
     return _trim(f'''<article class="card" data-cat="{a['cat']}" data-search="{search}">
-<a class="cover cov-{a['cat']}" href="/{a['slug']}/" aria-label="{esc(a['title']['ur'])} — article kholein" data-al-u="{esc(a['title']['ur'])} — article kholein" data-al-e="{esc(a['title']['en'])} — open the article"><img src="/{a['image']}" alt="{esc(a['imageAlt']['ur'])}" data-alt-u="{esc(a['imageAlt']['ur'])}" data-alt-e="{esc(a['imageAlt']['en'])}" loading="lazy" width="640" height="416" /><span class="thumb-top"><span class="thumb-cat">{esc(a['catLabel']['ur'])}</span><span class="view-hint">Read More →</span></span><span class="thumb-bottom"><span class="thumb-bar"></span><b data-u="{esc(a['cover']['ur'])}" data-e="{esc(a['cover']['en'])}">{esc(a['cover']['ur'])}</b></span></a>
+<a class="cover cov-{a['cat']}" href="/{a['slug']}/" aria-label="{esc(a['title']['ur'])} — article kholein" data-al-u="{esc(a['title']['ur'])} — article kholein" data-al-e="{esc(a['title']['en'])} — open the article"><img src="/{a['image']}"{srcset_attrs(a['image'], '(max-width:700px) 92vw, 400px')} alt="{esc(a['imageAlt']['ur'])}" data-alt-u="{esc(a['imageAlt']['ur'])}" data-alt-e="{esc(a['imageAlt']['en'])}" loading="lazy" width="640" height="416" /><span class="thumb-top"><span class="thumb-cat">{esc(a['catLabel']['ur'])}</span><span class="view-hint">Read More →</span></span><span class="thumb-bottom"><span class="thumb-bar"></span><b data-u="{esc(a['cover']['ur'])}" data-e="{esc(a['cover']['en'])}">{esc(a['cover']['ur'])}</b></span></a>
 <div class="card-body"><div class="meta"><a class="badge {BADGE.get(a['cat'],'badge-help')}" href="/category/{cat['slug']}/">{esc(a['catLabel']['ur'])}</a><time datetime="{a['date']}">{esc(a['dateDisplay'])}</time><span>• {a['mins']} <span data-u="min parhai" data-e="min read">min parhai</span></span><span>• By Sir Kashif</span></div>
 <h3><a href="/{a['slug']}/" data-u="{esc(a['title']['ur'])}" data-e="{esc(a['title']['en'])}">{esc(a['title']['ur'])}</a></h3>
 <p data-u="{esc(a['excerpt']['ur'])}" data-e="{esc(a['excerpt']['en'])}">{esc(a['excerpt']['ur'])}</p>
@@ -79,7 +97,7 @@ def card(a):
 def feat_card(a):
     f = a.get('featuredCard', {})
     cat = CAT_BY_KEY[a['cat']]
-    return _trim(f'''<article class="feat-card"><a class="feat-media" href="/{a['slug']}/" aria-label="{esc(f.get('ariaUr',''))}" data-al-u="{esc(f.get('ariaUr',''))}" data-al-e="{esc(f.get('ariaEn',''))}"><img src="/{a['image']}" alt="{esc(a['imageAlt']['ur'])}" data-alt-u="{esc(a['imageAlt']['ur'])}" data-alt-e="{esc(a['imageAlt']['en'])}" loading="lazy" width="1024" height="576" /><span class="feat-badge" data-u="{esc(f.get('badgeUr',''))}" data-e="{esc(f.get('badgeEn',''))}">{esc(f.get('badgeUr',''))}</span><span class="feat-free" data-u="{esc(f.get('chipUr',''))}" data-e="{esc(f.get('chipEn',''))}">{esc(f.get('chipUr',''))}</span><b class="feat-line" data-u="{esc(f.get('lineUr',''))}" data-e="{esc(f.get('lineEn',''))}">{f.get('lineUr','')}</b></a>
+    return _trim(f'''<article class="feat-card"><a class="feat-media" href="/{a['slug']}/" aria-label="{esc(f.get('ariaUr',''))}" data-al-u="{esc(f.get('ariaUr',''))}" data-al-e="{esc(f.get('ariaEn',''))}"><img src="/{a['image']}"{srcset_attrs(a['image'], '(max-width:700px) 92vw, 560px')} alt="{esc(a['imageAlt']['ur'])}" data-alt-u="{esc(a['imageAlt']['ur'])}" data-alt-e="{esc(a['imageAlt']['en'])}" loading="lazy" width="1024" height="576" /><span class="feat-badge" data-u="{esc(f.get('badgeUr',''))}" data-e="{esc(f.get('badgeEn',''))}">{esc(f.get('badgeUr',''))}</span><span class="feat-free" data-u="{esc(f.get('chipUr',''))}" data-e="{esc(f.get('chipEn',''))}">{esc(f.get('chipUr',''))}</span><b class="feat-line" data-u="{esc(f.get('lineUr',''))}" data-e="{esc(f.get('lineEn',''))}">{f.get('lineUr','')}</b></a>
 <div class="feat-body"><div class="meta"><a class="badge {BADGE.get(a['cat'],'badge-help')}" href="/category/{cat['slug']}/">{esc(a['catLabel']['ur'])}</a><span>{esc(a['dateDisplay'])}</span><span>• {a['mins']} <span data-u="min parhai" data-e="min read">min parhai</span></span><span>• By Sir Kashif</span></div>
 <h3><a href="/{a['slug']}/" data-u="{esc(a['title']['ur'])}" data-e="{esc(a['title']['en'])}">{esc(a['title']['ur'])}</a></h3>
 <p data-u="{esc(a['excerpt']['ur'])}" data-e="{esc(a['excerpt']['en'])}">{esc(a['excerpt']['ur'])}</p>
@@ -205,8 +223,7 @@ def shell(title, desc, canonical, h1_ur, h1_en, body, schema_objs, og_image='/as
 <html lang="ur-PK">
 <head>
 <script>if(location.hostname.endsWith('.pages.dev')){{var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);}}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DEJRP3550P"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-DEJRP3550P');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-DEJRP3550P');(function(){{function l(){{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-DEJRP3550P';document.head.appendChild(s);}}if('requestIdleCallback' in window){{requestIdleCallback(l,{{timeout:3000}});}}else if(document.readyState==='complete'){{setTimeout(l,1200);}}else{{window.addEventListener('load',function(){{setTimeout(l,1200);}});}}}})();</script>
 <meta charset="utf-8" />
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
@@ -440,7 +457,7 @@ def related_card(r):
     Badge must stay a <span> — an <a> badge inside the card <a> is invalid HTML and
     browsers tear the card apart (empty boxes, giant gold ovals, scattered text)."""
     return (f'<a class="related-card" href="/{r["slug"]}/">'
-            f'<span class="related-thumb"><img src="/{r["image"]}" alt="{esc(r["imageAlt"]["ur"])}" '
+            f'<span class="related-thumb"><img src="/{r["image"]}"{srcset_attrs(r["image"], "(max-width:700px) 92vw, 320px")} alt="{esc(r["imageAlt"]["ur"])}" '
             f'data-alt-u="{esc(r["imageAlt"]["ur"])}" data-alt-e="{esc(r["imageAlt"]["en"])}" '
             f'loading="lazy" width="640" height="360" /></span>'
             f'<span class="related-body"><span class="badge {BADGE.get(r["cat"], "badge-help")}" '
