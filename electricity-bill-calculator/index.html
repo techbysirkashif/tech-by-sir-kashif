@@ -34,7 +34,85 @@
 {"@context":"https://schema.org","@type":"WebPage","name":"Electricity Bill Calculator Pakistan","url":"https://techbysirkashif.com/electricity-bill-calculator/","description":"Electricity bill calculator Pakistan — apne units se bijli ka bill check karein. Protected aur unprotected tariff, GST aur surcharge ke saath.","inLanguage":"ur-PK","isPartOf":{"@type":"WebSite","name":"Tech by Sir Kashif","url":"https://techbysirkashif.com/"},"author":{"@type":"Person","name":"Sir Kashif"},"publisher":{"@type":"Organization","name":"Tech by Sir Kashif","url":"https://techbysirkashif.com/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://techbysirkashif.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://techbysirkashif.com/tools/"},{"@type":"ListItem","position":3,"name":"Electricity Bill Calculator","item":"https://techbysirkashif.com/electricity-bill-calculator/"}]}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bijli ka bill kaise calculate hota hai?","acceptedAnswer":{"@type":"Answer","text":"Kul bill = Energy + Fixed + FCA + QTA + FC surcharge, phir is par GST 18%. Masalan 300 units unprotected (1 kW): energy Rs 9,930 + fixed Rs 350 + FCA Rs 858 + QTA Rs 357 + FC surcharge Rs 969 = Rs 12,464, GST 18% Rs 2,244, kul bill Rs 14,708 (Dec 2026 rates)."}},{"@type":"Question","name":"Protected aur Unprotected consumer mein kya farq hai?","acceptedAnswer":{"@type":"Answer","text":"Protected: ordinary (non-ToU) meter + pichle 6 mahine har mahine 200 units ya kam. Kisi aik mahine mein bhi 201 units hon to unprotected rates lagte hain. Protected ko pehle 100 units kam rate par milte hain; unprotected mein slab ka rate sab units par lagta hai."}},{"@type":"Question","name":"Lifeline rate kis ko milta hai?","acceptedAnswer":{"@type":"Answer","text":"Lifeline sirf chhote consumers ke liye: 50 units tak Rs 3.95/unit, 51–100 units Rs 7.74/unit, koi fixed charge nahi. 100 units se zyada par Lifeline nahi lagta."}},{"@type":"Question","name":"FCA kya hai aur ye har mahine kyun badalta hai?","acceptedAnswer":{"@type":"Answer","text":"FCA fuel ki qeemat badalne par lagta hai; ab ye quarterly (FFCA) lagta hai. Dec 2026–Feb 2027 bills par FCA Rs 2.86/unit (NEPRA 8 Dec 2026, SRO 2353(I)/2026). Pehle: Nov 2026 Rs 2.3673, Sept 2026 Rs 2.0581."}},{"@type":"Question","name":"QTA kya hai?","acceptedAnswer":{"@type":"Answer","text":"QTA har quarter ke baad NEPRA ki manzoori se lagta hai. Jul–Sep 2026 quarter ke liye Rs 1.19/unit manzoor hua (5 Dec 2026). Pehle Sept–Nov 2026 bills par Rs 0.5194/unit."}},{"@type":"Question","name":"201 units par bill itna zyada kyun barh jata hai?","acceptedAnswer":{"@type":"Answer","text":"Unprotected mein slab ka rate SAB units par lagta hai. 200 units par Rs 28.91/unit (energy Rs 5,782), 201 units par Rs 33.10/unit (energy Rs 6,653) — sirf 1 unit zyada par kul bill lagbhag Rs 1,095 barh jata hai."}},{"@type":"Question","name":"FC surcharge kya hai?","acceptedAnswer":{"@type":"Answer","text":"FC surcharge zyada tar consumers ke liye Rs 3.23/unit hai. Protected ke liye figure mukhtalif sources mein mukhtalif hai (Rs 1.43 ya Rs 0.43) — box editable hai, apne bill se check karke daalein."}},{"@type":"Question","name":"Calculator ka result final hai?","acceptedAnswer":{"@type":"Answer","text":"Nahi — result sirf andaza hai. FCA aur QTA badalte rehte hain, is liye har rate ke saath 'as of' date aur editable box hai. PTV fee aur non-filer advance income tax default 0 hain — apne bill se daalein. Asal bill aapke DISCO (LESCO, K-Electric waghera) ka hoga."}},{"@type":"Question","name":"Bijli ka bill check karne ka tarika kya hai?","acceptedAnswer":{"@type":"Answer","text":"Apne bill par 14-digit reference number dekhein aur 8118 par SMS karein, ya apne DISCO ki website par reference number se bill check karein. K-Electric ke liye 8119 par SMS karein. Madad ke liye helpline 118 par rabta karein."}}]}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Bijli ka bill kaise calculate hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kul bill = Energy + Fixed + FCA + QTA + FC surcharge, phir is par GST 18%. Masalan 300 units unprotected (1 kW): energy Rs 9,930 + fixed Rs 350 + FCA Rs 858 + QTA Rs 357 + FC surcharge Rs 969 = Rs 12,464, GST 18% Rs 2,244, kul bill Rs 14,708 (Dec 2026 rates)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Protected aur Unprotected consumer mein kya farq hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Protected: ordinary (non-ToU) meter + pichle 6 mahine har mahine 200 units ya kam. Kisi aik mahine mein bhi 201 units hon to unprotected rates lagte hain. Protected ko pehle 100 units kam rate par milte hain; unprotected mein slab ka rate sab units par lagta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lifeline rate kis ko milta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lifeline sirf chhote consumers ke liye: 50 units tak Rs 3.95/unit, 51–100 units Rs 7.74/unit, koi fixed charge nahi. 100 units se zyada par Lifeline nahi lagta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FCA kya hai aur ye har mahine kyun badalta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FCA fuel ki qeemat badalne par lagta hai; ab ye quarterly (FFCA) lagta hai. Dec 2026–Feb 2027 bills par FCA Rs 2.86/unit (NEPRA 8 Dec 2026, SRO 2353(I)/2026). Pehle: Nov 2026 Rs 2.3673, Sept 2026 Rs 2.0581."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "QTA kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QTA har quarter ke baad NEPRA ki manzoori se lagta hai. Jul–Sep 2026 quarter ke liye Rs 1.19/unit manzoor hua (5 Dec 2026). Pehle Sept–Nov 2026 bills par Rs 0.5194/unit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "201 units par bill itna zyada kyun barh jata hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unprotected mein slab ka rate SAB units par lagta hai. 200 units par Rs 28.91/unit (energy Rs 5,782), 201 units par Rs 33.10/unit (energy Rs 6,653) — sirf 1 unit zyada par kul bill lagbhag Rs 1,095 barh jata hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FC surcharge kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FC surcharge zyada tar consumers ke liye Rs 3.23/unit hai. Protected ke liye figure mukhtalif sources mein mukhtalif hai (Rs 1.43 ya Rs 0.43) — box editable hai, apne bill se check karke daalein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Calculator ka result final hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi — result sirf andaza hai. FCA aur QTA badalte rehte hain, is liye har rate ke saath 'as of' date aur editable box hai. PTV fee aur non-filer advance income tax default 0 hain — apne bill se daalein. Asal bill aapke DISCO (LESCO, K-Electric waghera) ka hoga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bijli ka bill check karne ka tarika kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apne bill par 14-digit reference number dekhein aur 8118 par SMS karein, ya apne DISCO ki website par reference number se bill check karein. K-Electric ke liye 8119 par SMS karein. Madad ke liye helpline 118 par rabta karein."
+      }
+    }
+  ],
+  "inLanguage": "ur-PK"
+}
 </script>
 <style>
 :root{
@@ -350,6 +428,30 @@ input[type=number],input[type=text]{border-color:#B7C5DB}
   .rv-field input::placeholder,.rv-field textarea::placeholder{color:#8FA3BC}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Electricity Bill Calculator 2026 — Bijli Bill Units to Rs",
+  "url": "https://techbysirkashif.com/electricity-bill-calculator/",
+  "description": "Bijli bill calculator Pakistan 2026 — units dal kar LESCO, FESCO, MEPCO ya K-Electric ka bill nikalein. GST, surcharge aur 200-unit warning ke saath.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ur-PK",
+    "en"
+  ],
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@id": "https://techbysirkashif.com/#organization"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PKR"
+  }
+}
+</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -594,7 +696,7 @@ input[type=number],input[type=text]{border-color:#B7C5DB}
     <a href="/categories/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Categories</a>
     <a href="/faq/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">FAQ</a>
   </div></div>
-  <nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/articles/">Latest Articles</a><a href="/mobile-prices/">Mobile Prices</a><a href="/faq/">FAQ</a><a href="/">Home</a></nav>
+  <nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/articles/">Latest Articles</a><a href="/mobile-prices/">Mobile Prices</a><a href="/faq/">FAQ</a><a href="/">Home</a><a href="https://www.facebook.com/profile.php?id=61597184294386" target="_blank" rel="noopener">Facebook Page</a></nav>
   <div data-u="Bill ka andaza NEPRA SRO 279(I)/2026 (12 Feb 2026) ke mutabiq hai.&lt;br&gt;FCA aur QTA badalte rehte hain — asal bill&lt;br&gt;apne DISCO se confirm karein." data-e="The bill estimate follows NEPRA SRO 279(I)/2026 (12 Feb 2026).&lt;br&gt;FCA and QTA keep changing — confirm your actual bill&lt;br&gt;with your DISCO.">Bill ka andaza NEPRA SRO 279(I)/2026 (12 Feb 2026) ke mutabiq hai.<br>FCA aur QTA badalte rehte hain — asal bill<br>apne DISCO se confirm karein.</div>
 </div></footer>
 <div id="cookieBanner" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:150;background:#0A1830;border-top:1px solid rgba(255,255,255,.16);padding:12px 16px;box-shadow:0 -8px 30px rgba(0,0,0,.45)" role="dialog" aria-label="Cookie consent"><div style="max-width:980px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span id="cookieBannerText" style="flex:1;min-width:220px;font-size:.88rem;line-height:1.55;color:#EAEDF2" data-u="Ye website cookies istemal karti hai — behtar tajurba, analytics aur ads ke liye. Tafseel ke liye Cookie Policy parhein." data-e="This website uses cookies — for a better experience, analytics and ads. Read our Cookie Policy for details.">Ye website cookies istemal karti hai — behtar tajurba, analytics aur ads ke liye. Tafseel ke liye Cookie Policy parhein.</span><a href="/cookie-policy/" style="font-size:.88rem;font-weight:700;color:#7fb3ff;white-space:nowrap" data-u="Cookie Policy parhein" data-e="Read Cookie Policy">Cookie Policy parhein</a><button id="cookieAccept" type="button" style="background:#1a5fd0;color:#fff;border:0;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;white-space:nowrap" data-u="Accept karein" data-e="Accept">Accept karein</button><button id="cookieClose" type="button" aria-label="Close" style="background:transparent;color:#B4BAC2;border:1px solid rgba(255,255,255,.25);border-radius:999px;width:34px;height:34px;font-size:1rem;cursor:pointer;line-height:1">&times;</button></div></div>

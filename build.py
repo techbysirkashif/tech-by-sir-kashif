@@ -45,6 +45,72 @@ def srcset_attrs(image, sizes):
 def strip_tags(s): return re.sub(r'<[^>]+>', '', str(s))
 def plain(s): return re.sub(r'\s+', ' ', strip_tags(s)).strip()
 
+# ---------- Phase 3 schema: shared entities (2026-12-15) ----------
+PERSON_ID = SITE + '/about/#sir-kashif'
+ORG_ID = SITE + '/#organization'
+WEBSITE_ID = SITE + '/#website'
+PERSON = {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    "name": "Kashif Shahzad",
+    "alternateName": "Sir Kashif",
+    "url": SITE + "/about/",
+    "image": SITE + "/assets/sir-kashif-og-1200x630.jpg",
+    "jobTitle": "Teacher & Digital Marketer",
+    "knowsAbout": ["Physics", "Technology", "Digital Marketing", "Designing", "Website Development"],
+}
+ORG = {
+    "@type": "Organization",
+    "@id": ORG_ID,
+    "name": "Tech by Sir Kashif",
+    "url": SITE + "/",
+    "logo": {"@type": "ImageObject", "url": SITE + "/assets/ai-brain-icon.webp", "width": 256, "height": 256},
+    "founder": {"@id": PERSON_ID},
+    "sameAs": ["https://www.facebook.com/profile.php?id=61597184294386"],
+}
+
+def image_size(relpath):
+    """(width, height) for WebP/JPG/PNG via stdlib header parsing; None if unknown."""
+    p = os.path.join(ROOT, relpath.lstrip('/'))
+    try:
+        with open(p, 'rb') as f: data = f.read(64 * 1024)
+    except OSError:
+        return None
+    if data[:4] == b'RIFF' and data[8:12] == b'WEBP':
+        fmt = data[12:16]
+        if fmt == b'VP8X':
+            w = 1 + int.from_bytes(data[24:27], 'little'); h = 1 + int.from_bytes(data[27:30], 'little')
+            return w, h
+        if fmt == b'VP8L':
+            b0, b1, b2, b3 = data[21], data[22], data[23], data[24]
+            w = 1 + (((b1 & 0x3F) << 8) | b0); h = 1 + (((b3 & 0x0F) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6))
+            return w, h
+        if fmt == b'VP8 ':
+            w = int.from_bytes(data[26:28], 'little') & 0x3FFF; h = int.from_bytes(data[28:30], 'little') & 0x3FFF
+            return w, h
+        return None
+    if data[:8] == b'\x89PNG\r\n\x1a\n':
+        return int.from_bytes(data[16:20], 'big'), int.from_bytes(data[20:24], 'big')
+    if data[:2] == b'\xff\xd8':
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF: i += 1; continue
+            marker = data[i + 1]
+            if marker in (0xC0, 0xC1, 0xC2):
+                h = int.from_bytes(data[i + 5:i + 7], 'big'); w = int.from_bytes(data[i + 7:i + 9], 'big')
+                return w, h
+            seg = int.from_bytes(data[i + 2:i + 4], 'big')
+            if seg < 2: break
+            i += 2 + seg
+    return None
+
+def image_object(relpath, caption=None):
+    obj = {"@type": "ImageObject", "url": SITE + "/" + relpath.lstrip('/')}
+    size = image_size(relpath)
+    if size: obj["width"], obj["height"] = size
+    if caption: obj["caption"] = caption
+    return obj
+
 ARTICLES = load('articles.json')
 CATS = load('categories.json')
 TOOLS = load('tools.json')
@@ -130,7 +196,7 @@ def faq_schema(faqs, short_ids=()):
         a = f['aShort']['ur'] if f['id'] in short_ids and 'aShort' in f else f['a']['ur']
         ents.append({'@type': 'Question', 'name': plain(f['q']['ur']),
                      'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}})
-    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': ents}
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'ur-PK', 'mainEntity': ents}
 
 def patch(html_text, name, content, js=False):
     if js:
@@ -148,12 +214,11 @@ featured = sorted([a for a in ARTICLES if a.get('featured')], key=lambda a: a['f
 home_faqs = [f for f in FAQS if f.get('home')]
 home_faqs.sort(key=lambda f: ['faq1','faq2','faq9','faq3','faq5','faq7'].index(f['id']))
 schema = [
- {'@context':'https://schema.org','@type':'WebSite','name':'Tech by Sir Kashif','url':SITE+'/',
-  'inLanguage':'ur-PK','potentialAction':{'@type':'SearchAction',
+ {'@context':'https://schema.org','@type':'WebSite','@id':WEBSITE_ID,'name':'Tech by Sir Kashif','url':SITE+'/',
+  'inLanguage':['ur-PK','en'],'publisher':{'@id':ORG_ID},'potentialAction':{'@type':'SearchAction',
    'target':{'@type':'EntryPoint','urlTemplate':SITE+'/articles/?q={search_term_string}'},
    'query-input':'required name=search_term_string'}},
- {'@context':'https://schema.org','@type':'Organization','name':'Tech by Sir Kashif','url':SITE+'/',
-  'logo':SITE+'/assets/ai-brain-icon.webp'},
+ dict({'@context':'https://schema.org'}, **ORG),
  faq_schema(home_faqs, short_ids={'faq7'}),
  {'@context':'https://schema.org','@type':'ItemList','name':'Latest Articles — Tech by Sir Kashif',
   'itemListElement':[{'@type':'ListItem','position':i+1,'url':f"{SITE}/{a['slug']}/",'name':plain(a['title']['ur'])} for i,a in enumerate(latest)]},
@@ -210,7 +275,7 @@ FOOTER = '''<footer><div class="wrap">
 <a href="/categories/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">Categories</a>
 <a href="/faq/" style="margin:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;font-size:.8rem">FAQ</a>
 </div></div>
-<nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/articles/">Latest Articles</a><a href="/mobile-prices/">Mobile Prices</a><a href="/faq/">FAQ</a><a href="/">Home</a></nav>
+<nav aria-label="Footer"><a href="/about/">About Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact</a><a href="/articles/">Latest Articles</a><a href="/mobile-prices/">Mobile Prices</a><a href="/faq/">FAQ</a><a href="/">Home</a><a href="https://www.facebook.com/profile.php?id=61597184294386" target="_blank" rel="noopener">Facebook Page</a></nav>
 <div data-u="Qeematein December 2026 ki market ke hisaab se hain&lt;br&gt;aur change ho sakti hain. Khareedne se pehle&lt;br&gt;shop se confirm karein aur PTA approved check karein." data-e="Prices follow the December 2026 market&lt;br&gt;and can change. Before buying,&lt;br&gt;confirm with the shop and check PTA approval.">Qeematein December 2026 ki market ke hisaab se hain<br>aur change ho sakti hain. Khareedne se pehle<br>shop se confirm karein aur PTA approved check karein.</div>
 <div class="foot-disclosure" data-u="Disclosure: Is website par kuch links affiliate ho sakte hain — TODO: Sir Kashif confirm karein ke affiliate links istemal hote hain ya nahi. Qeematein market ke hisaab se badal sakti hain." data-e="Disclosure: Some links on this website may be affiliate links — TODO: Sir Kashif to confirm whether affiliate links are used. Prices may change with the market.">Disclosure: Is website par kuch links affiliate ho sakte hain — TODO: Sir Kashif confirm karein ke affiliate links istemal hote hain ya nahi. Qeematein market ke hisaab se badal sakti hain.</div>
 </div></footer>'''
@@ -332,7 +397,8 @@ for c in CATS:
 <div class="cat-grid">{rel}</div>'''
     schema = [crumb_schema([('Home','Home','/'), ('Categories','Categories','/categories/'), (c['title']['ur'], c['title']['en'], f"/category/{c['slug']}/")]),
               {'@context':'https://schema.org','@type':'CollectionPage','name':plain(c['title']['ur']),
-               'url':f"{SITE}/category/{c['slug']}/",'inLanguage':'ur-PK',
+               'description':plain(c['desc']['ur']),
+               'url':f"{SITE}/category/{c['slug']}/",'inLanguage':['ur-PK','en'],'isPartOf':{'@id':WEBSITE_ID},
                'mainEntity':{'@type':'ItemList','numberOfItems':len(arts),
                  'itemListElement':[{'@type':'ListItem','position':i+1,'url':f"{SITE}/{a['slug']}/",'name':plain(a['title']['ur'])} for i,a in enumerate(arts)]}}]
     write_page(f"category/{c['slug']}/index.html",
@@ -348,7 +414,11 @@ write_page('categories/index.html',
            shell('Categories — Tech by Sir Kashif', 'Mobile price, AI tools, laptop help aur tamam 15 categories — har category ke articles Roman Urdu mein. Tech by Sir Kashif.',
                  SITE+'/categories/', 'Categories', 'Categories', body,
                  [crumb_schema([('Home','Home','/'), ('Categories','Categories','/categories/')]),
-                  {'@context':'https://schema.org','@type':'CollectionPage','name':'Categories','url':SITE+'/categories/'}]))
+                  {'@context':'https://schema.org','@type':'CollectionPage','name':'Categories','url':SITE+'/categories/',
+                   'description':'Tech by Sir Kashif ki tamam 15 categories — har category ke articles Roman Urdu mein.',
+                   'inLanguage':['ur-PK','en'],'isPartOf':{'@id':WEBSITE_ID},
+                   'mainEntity':{'@type':'ItemList','numberOfItems':len(CATS),
+                     'itemListElement':[{'@type':'ListItem','position':i+1,'url':f"{SITE}/category/{c['slug']}/",'name':plain(c['title']['ur'])} for i,c in enumerate(CATS)]}}]))
 
 # ---------- articles list (paginated, searchable) ----------
 PER = 12
@@ -388,7 +458,11 @@ for pi, chunk in enumerate(pages):
                      f'Tech by Sir Kashif ke tamam {len(ARTICLES)} articles Roman Urdu mein — mobile price, AI tools, laptop help aur free tools guides.',
                      SITE+url, 'Saare Articles', 'All Articles', body,
                      [crumb_schema([('Home','Home','/'), ('Articles','Articles','/articles/')]),
-                      {'@context':'https://schema.org','@type':'CollectionPage','name':'Saare Articles','url':SITE+url}]))
+                      {'@context':'https://schema.org','@type':'CollectionPage','name':'Saare Articles','url':SITE+url,
+                       'description':f'Tech by Sir Kashif ke tamam {len(ARTICLES)} articles Roman Urdu mein — mobile price, AI tools, laptop help aur free tools guides.',
+                       'inLanguage':['ur-PK','en'],'isPartOf':{'@id':WEBSITE_ID},
+                       'mainEntity':{'@type':'ItemList','numberOfItems':len(chunk),
+                         'itemListElement':[{'@type':'ListItem','position':i+1,'url':f"{SITE}/{a['slug']}/",'name':plain(a['title']['ur'])} for i,a in enumerate(chunk)]}}]))
 
 # ---------- mobile prices ----------
 def phone_card(p):
@@ -409,12 +483,31 @@ body = crumbs([('Home','Home','/'), ('Mobile Prices','Mobile Prices',None)]) + f
 {chr(10).join(phone_card(p) for p in sorted(MOBILES, key=lambda x: -x['score']))}
 </div>
 <p style="margin-top:18px"><a class="btn btn-ghost" href="/category/mobile-price-pakistan/" data-u="Mobile price articles parhein →" data-e="Read mobile price articles →">Mobile price articles parhein →</a></p>'''
+def product_schema(p):
+    """Product schema from real card data only (Phase 3). No availability:
+    these are December 2026 market rates, not stock we hold. No ratings:
+    article star ratings rate the guide, not the phone."""
+    specs = ', '.join(f"{k} {v}" for k, v in p['specs'])
+    desc = f"{p['name']} price in Pakistan: Rs {p['price']:,} (December 2026 market rate). {specs}. " + ' '.join(p['pros'])
+    offer = {'@type':'Offer','priceCurrency':'PKR','price':str(p['price']),'priceValidUntil':'2026-12-31'}
+    if p.get('articleSlug'): offer['url'] = f"{SITE}/{p['articleSlug']}/"
+    return {'@type':'Product','name':p['name'],
+            'brand':{'@type':'Brand','name':p['brand']},
+            'category':'Mobile Phone',
+            'description':desc,
+            'image':image_object(p['img'], caption=f"{p['name']} — price in Pakistan"),
+            'offers':offer}
+
 write_page('mobile-prices/index.html',
            shell('Mobile Price in Pakistan December 2026 — Latest Rates',
                  'Mobile price in Pakistan December 2026 — Infinix, Samsung, Xiaomi, Vivo aur mazeed phones ki qeematein, specs aur score ke saath. Compare bhi karein.',
                  SITE+'/mobile-prices/', 'Mobile Price in Pakistan', 'Mobile Price in Pakistan', body,
                  [crumb_schema([('Home','Home','/'), ('Mobile Prices','Mobile Prices','/mobile-prices/')]),
-                  {'@context':'https://schema.org','@type':'CollectionPage','name':'Mobile Price in Pakistan','url':SITE+'/mobile-prices/'}]))
+                  {'@context':'https://schema.org','@type':'CollectionPage','name':'Mobile Price in Pakistan','url':SITE+'/mobile-prices/',
+                   'description':'Pakistan mein mobile ki qeematein — har mobile ka Sir Kashif score, specs aur full review. Qeematein December 2026 ki market ke hisaab se hain.',
+                   'inLanguage':['ur-PK','en'],'isPartOf':{'@id':WEBSITE_ID},
+                   'mainEntity':{'@type':'ItemList','numberOfItems':len(MOBILES),
+                     'itemListElement':[{'@type':'ListItem','position':i+1,'item':product_schema(p)} for i,p in enumerate(sorted(MOBILES, key=lambda x: -x['score']))]}}]))
 
 # ---------- faq page ----------
 body = crumbs([('Home','Home','/'), ('FAQ','FAQ',None)]) + f'''
@@ -466,6 +559,93 @@ def related_card(r):
             f'<span class="related-ex" data-u="{esc(r["excerpt"]["ur"])}" data-e="{esc(r["excerpt"]["en"])}">{esc(r["excerpt"]["ur"])}</span>'
             f'</span></a>')
 
+# ---------- Phase 3: BlogPosting completion + HowTo helpers ----------
+def _balanced_segment(s, marker):
+    """Return inner HTML of the <div> whose opening tag contains marker (div-balanced)."""
+    m = re.search(r'<div[^>]*' + re.escape(marker) + r'[^>]*>', s)
+    if not m: return None
+    depth, i = 1, m.end()
+    for t in re.finditer(r'<div\b[^>]*>|</div>', s[m.end():]):
+        depth += 1 if t.group(0).startswith('<div') else -1
+        if depth == 0: return s[m.end():m.end() + t.start()]
+    return None
+
+def ru_word_count(s):
+    """Word count of the visible Roman Urdu article body (EN segment excluded)."""
+    seg = _balanced_segment(s, 'langUr')
+    if seg is None:
+        m = re.search(r'<article[^>]*>(.*?)</article>', s, re.S)
+        seg = m.group(1) if m else ''
+        en = _balanced_segment(seg, 'langEn')
+        if en: seg = seg.replace(en, ' ')
+    seg = re.sub(r'<script.*?</script>', ' ', seg, flags=re.S)
+    return len(plain(seg).split())
+
+def howto_schema(s, a):
+    """HowTo from visible RU 'Step N' h2 headings + following paragraph/list text.
+    Returns None when the article has no clear numbered steps (most articles)."""
+    seg = _balanced_segment(s, 'langUr') or s
+    heads = list(re.finditer(r'<h2[^>]*>(.*?)</h2>', seg, re.S))
+    steps = []
+    for i, h in enumerate(heads):
+        name = plain(h.group(1))
+        if not re.match(r'Step\s+\d+\b', name): continue
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(seg)
+        chunk = seg[h.end():end]
+        chunk = re.sub(r"<div class='step-shot'>.*?</div>\s*</div>", ' ', chunk, flags=re.S)
+        parts = [plain(p) for p in re.findall(r'<p[^>]*>(.*?)</p>', chunk, re.S)]
+        parts += [plain(li) for li in re.findall(r'<li[^>]*>(.*?)</li>', chunk, re.S)]
+        text = ' '.join(x for x in parts if x).strip()
+        if text: steps.append({'@type':'HowToStep','position':len(steps)+1,'name':name,'text':text})
+    if len(steps) < 3: return None
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
+    return {'@context':'https://schema.org','@type':'HowTo',
+            'name': plain(h1.group(1)) if h1 else plain(a['title']['ur']),
+            'description': plain(a['desc']['ur']) if isinstance(a.get('desc'), dict) else plain(a.get('desc','')),
+            'inLanguage':'ur-PK','step':steps}
+
+LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+def complete_blogposting(s, a):
+    """Complete/normalise the article's BlogPosting + FAQPage JSON-LD (Phase 3)."""
+    canonical = f"{SITE}/{a['slug']}/"
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
+    headline = plain(h1.group(1)) if h1 else plain(a['title']['ur'])
+    md = re.search(r'<meta name="description" content="([^"]*)"', s)
+    description = H.unescape(md.group(1)) if md else plain(a.get('desc', ''))
+    def repl(m):
+        try: obj = json.loads(m.group(1))
+        except Exception: return m.group(0)
+        if not isinstance(obj, dict): return m.group(0)
+        if obj.get('@type') == 'FAQPage':
+            obj['inLanguage'] = 'ur-PK'
+            return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
+        if obj.get('@type') != 'BlogPosting': return m.group(0)
+        obj['headline'] = headline
+        obj['description'] = description
+        obj['image'] = image_object(a['image'], caption=plain(a['imageAlt']['ur']))
+        obj['author'] = PERSON
+        obj['publisher'] = ORG
+        obj['datePublished'] = obj.get('datePublished') or a['date']
+        obj['dateModified'] = obj.get('dateModified') or obj['datePublished']
+        obj['mainEntityOfPage'] = {'@type':'WebPage','@id':canonical}
+        obj['isPartOf'] = {'@id':WEBSITE_ID}
+        obj['inLanguage'] = ['ur-PK','en']
+        obj['articleSection'] = plain(a['catLabel']['en'])
+        if a.get('keywords'): obj['keywords'] = ', '.join(a['keywords'])
+        wc = obj.get('wordCount')
+        obj['wordCount'] = int(wc) if str(wc).isdigit() else ru_word_count(s)
+        if not obj.get('about'): obj['about'] = headline
+        return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
+    s = LD_RE.sub(repl, s)
+    # HowTo: regenerate from visible steps (remove any previous HowTo block first)
+    s = re.sub(r'<script type="application/ld\+json">\s*\{[^<]*?"@type"\s*:\s*"HowTo".*?</script>\n?', '', s, flags=re.S)
+    howto = howto_schema(s, a)
+    if howto:
+        block = '<script type="application/ld+json">\n' + json.dumps(howto, ensure_ascii=False, indent=2) + '\n</script>\n'
+        s = s.replace('</head>', block + '</head>', 1)
+    return s
+
 # ---------- article pages: category label/breadcrumb -> category page ----------
 patched = 0
 for a in ARTICLES:
@@ -499,13 +679,13 @@ for a in ARTICLES:
         if _hrefs:
             _cards = '\n'.join(related_card(ART_BY_SLUG[_h]) for _h in _hrefs[:3])
             s = s[:_rm.start(2)] + '\n' + _cards + '\n' + s[_rm.end(2):]
-    # BlogPosting author -> Person (Kashif Shahzad) with @id
-    s = re.sub(r'"author":\s*\{[^}]*\}', '"author": ' + json.dumps(PERSON, ensure_ascii=False), s, count=1)
     s = s.replace('<meta name="author" content="Sir Kashif" />', '<meta name="author" content="Kashif Shahzad" />')
     # JSON-LD hygiene: drop trailing commas before ] or } inside ld+json blocks
     def _ld_fix(m):
         return '<script type="application/ld+json">' + re.sub(r',(\s*[\]}])', r'\1', m.group(1)) + '</script>'
     s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', _ld_fix, s, flags=re.S)
+    # Phase 3: complete BlogPosting fields + FAQ inLanguage + HowTo where steps exist
+    s = complete_blogposting(s, a)
     if s != orig:
         open(path, 'w', encoding='utf-8').write(s); patched += 1
     else:
@@ -523,6 +703,96 @@ if '"ProfilePage"' not in about_s:
     about_s = about_s.replace('</head>', block + '</head>', 1)
     open(about_path, 'w', encoding='utf-8').write(about_s)
     print('about ProfilePage schema added')
+
+# ---------- Phase 3: SoftwareApplication schema for all 17 tools ----------
+TOOL_CATEGORY = {'percentage-calculator':'EducationalApplication','test-maker':'EducationalApplication',
+ 'syllabus-maker':'EducationalApplication','electricity-bill-calculator':'FinanceApplication',
+ 'pta-tax-calculator':'FinanceApplication','zakat-calculator':'FinanceApplication'}
+def complete_tool_schema(s, t):
+    title_m = re.search(r'<title>(.*?)</title>', s, re.S)
+    name = plain(title_m.group(1)).split('|')[0].strip() if title_m else plain(t['title']['en'])
+    md = re.search(r'<meta name="description" content="([^"]*)"', s)
+    description = H.unescape(md.group(1)) if md else plain(t['desc']['ur'])
+    found = []
+    def repl(m):
+        try: obj = json.loads(m.group(1))
+        except Exception: return m.group(0)
+        if not isinstance(obj, dict) or obj.get('@type') not in ('SoftwareApplication','WebApplication'):
+            if isinstance(obj, dict) and obj.get('@type') == 'FAQPage':
+                obj['inLanguage'] = 'ur-PK'
+                return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
+            return m.group(0)
+        found.append(1)
+        obj['name'] = obj.get('name') or name
+        obj['url'] = SITE + t['url']
+        obj['description'] = obj.get('description') or description
+        obj['applicationCategory'] = obj.get('applicationCategory') or TOOL_CATEGORY.get(t['slug'], 'UtilitiesApplication')
+        obj['operatingSystem'] = 'Web'
+        obj['inLanguage'] = ['ur-PK','en']
+        obj['isAccessibleForFree'] = True
+        obj['publisher'] = {'@id': ORG_ID}
+        offer = obj.get('offers') if isinstance(obj.get('offers'), dict) else {}
+        offer.update({'@type':'Offer','price':'0','priceCurrency':'PKR'})
+        obj['offers'] = offer
+        return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
+    s = LD_RE.sub(repl, s)
+    if not found:
+        sa = {'@context':'https://schema.org','@type':'SoftwareApplication','name':name,
+              'url':SITE + t['url'],'description':description,
+              'applicationCategory':TOOL_CATEGORY.get(t['slug'], 'UtilitiesApplication'),
+              'operatingSystem':'Web','inLanguage':['ur-PK','en'],'isAccessibleForFree':True,
+              'publisher':{'@id':ORG_ID},
+              'offers':{'@type':'Offer','price':'0','priceCurrency':'PKR'}}
+        block = '<script type="application/ld+json">\n' + json.dumps(sa, ensure_ascii=False, indent=2) + '\n</script>\n'
+        s = s.replace('</head>', block + '</head>', 1)
+    return s
+
+for t in TOOLS:
+    path = os.path.join(ROOT, t['slug'], 'index.html')
+    s = open(path, encoding='utf-8').read(); orig = s
+    s = complete_tool_schema(s, t)
+    if s != orig: open(path, 'w', encoding='utf-8').write(s)
+print('tool schema completed for', len(TOOLS), 'tools')
+
+# ---------- Phase 3: /tools/ ItemList + static-page Organization logo ----------
+tools_idx_path = os.path.join(ROOT, 'tools', 'index.html')
+ti = open(tools_idx_path, encoding='utf-8').read()
+if '"Tech by Sir Kashif ke Muft Tools"' not in ti:
+    itemlist = {'@context':'https://schema.org','@type':'ItemList','name':'Tech by Sir Kashif ke Muft Tools',
+                'numberOfItems':len(TOOLS),
+                'itemListElement':[{'@type':'ListItem','position':i+1,'url':SITE + t['url'],'name':plain(t['title']['ur'])} for i,t in enumerate(TOOLS)]}
+    block = '<script type="application/ld+json">\n' + json.dumps(itemlist, ensure_ascii=False, indent=2) + '\n</script>\n'
+    ti = ti.replace('</head>', block + '</head>', 1)
+    open(tools_idx_path, 'w', encoding='utf-8').write(ti)
+    print('tools index ItemList added')
+
+def complete_org_logo(s):
+    def repl(m):
+        try: obj = json.loads(m.group(1))
+        except Exception: return m.group(0)
+        changed = False
+        def fix(o):
+            nonlocal changed
+            if isinstance(o, dict):
+                if o.get('@type') == 'Organization':
+                    if not isinstance(o.get('logo'), dict): o['logo'] = ORG['logo']; changed = True
+                    if '@id' not in o: o['@id'] = ORG_ID; changed = True
+                    if o.get('sameAs') != ORG['sameAs']: o['sameAs'] = ORG['sameAs']; changed = True
+                for v in o.values(): fix(v)
+            elif isinstance(o, list):
+                for v in o: fix(v)
+        fix(obj)
+        if isinstance(obj, dict) and obj.get('@type') == 'FAQPage' and 'inLanguage' not in obj:
+            obj['inLanguage'] = 'ur-PK'; changed = True
+        return ('<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>') if changed else m.group(0)
+    return LD_RE.sub(repl, s)
+
+for _static in ('about','contact','privacy-policy','cookie-policy','terms-and-conditions'):
+    _p = os.path.join(ROOT, _static, 'index.html')
+    _s = open(_p, encoding='utf-8').read(); _o = _s
+    _s = complete_org_logo(_s)
+    if _s != _o: open(_p, 'w', encoding='utf-8').write(_s)
+print('static Organization logo completed')
 
 # ---------- sitemap + redirects ----------
 def mtime(path):
