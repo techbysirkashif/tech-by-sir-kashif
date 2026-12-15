@@ -576,6 +576,21 @@ open(os.path.join(ROOT, '_redirects'), 'w', encoding='utf-8').write(
     "/mobile-garam-kyun-hota-hai-wajah-solutions-urdu /smartphone-overheating-causes-and-solutions/ 301\n"
     "/mobile-garam-kyun-hota-hai-wajah-solutions-urdu/ /smartphone-overheating-causes-and-solutions/ 301\n"
     "/about-us /about/ 301\n/about-us/ /about/ 301\n"
+    "# Notes hub: legacy Class 9 subject pages (404, crawled 2026-12-09) -> hub anchors.\n"
+    "/biology-important-short-questions-class-9 /class-9-important-short-questions/#biology 301\n"
+    "/biology-important-short-questions-class-9/ /class-9-important-short-questions/#biology 301\n"
+    "/chemistry-important-short-questions-class-9 /class-9-important-short-questions/#chemistry 301\n"
+    "/chemistry-important-short-questions-class-9/ /class-9-important-short-questions/#chemistry 301\n"
+    "/computer-important-short-questions-class-9 /class-9-important-short-questions/#computer 301\n"
+    "/computer-important-short-questions-class-9/ /class-9-important-short-questions/#computer 301\n"
+    "/physics-important-short-questions-class-9 /class-9-important-short-questions/#physics 301\n"
+    "/physics-important-short-questions-class-9/ /class-9-important-short-questions/#physics 301\n"
+    "/english-important-short-questions-class-9 /class-9-important-short-questions/#english 301\n"
+    "/english-important-short-questions-class-9/ /class-9-important-short-questions/#english 301\n"
+    "/urdu-important-short-questions-class-9 /class-9-important-short-questions/#urdu 301\n"
+    "/urdu-important-short-questions-class-9/ /class-9-important-short-questions/#urdu 301\n"
+    "/category/class-9-notes /class-9-important-short-questions/ 301\n"
+    "/category/class-9-notes/ /class-9-important-short-questions/ 301\n"
     "/terms-of-service /terms-and-conditions/ 301\n/terms-of-service/ /terms-and-conditions/ 301\n")
 # Fallback: Pages direct-upload did not apply the _redirects rule (verified 404
 # on preview 2026-12-14), so also ship a meta-refresh redirect page.

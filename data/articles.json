@@ -1,5 +1,50 @@
 [
  {
+  "id": 47,
+  "slug": "class-9-important-short-questions",
+  "cat": "edu",
+  "catSlug": "taleem-board-exams",
+  "catLabel": {
+   "ur": "Education",
+   "en": "Education"
+  },
+  "title": {
+   "ur": "Class 9 Important Short Questions — Saare Subjects Ke Sawal Jawab",
+   "en": "Class 9 Important Short Questions — All Subjects Q&A"
+  },
+  "excerpt": {
+   "ur": "Class 9 ke saare subjects ke important short questions ek hi page par — Biology, Chemistry, Physics, Computer, English aur Urdu ke board-pattern sawal jawab aur study tips.",
+   "en": "Class 9 important short questions for all subjects on one page — Biology, Chemistry, Physics, Computer, English and Urdu board-pattern Q&A with study tips."
+  },
+  "desc": {
+   "ur": "Class 9 important short questions saare subjects ke — Biology, Chemistry, Physics, Computer, English aur Urdu ke board-pattern sawal jawab ek hi page par, study tips ke saath.",
+   "en": "Class 9 important short questions for all subjects — Biology, Chemistry, Physics, Computer, English and Urdu board-pattern Q&A on one page, with study tips."
+  },
+  "keywords": [
+   "class 9 important short questions",
+   "9th class short questions",
+   "biology short questions class 9",
+   "chemistry short questions class 9",
+   "physics short questions class 9",
+   "class 9 notes",
+   "9th class board exam"
+  ],
+  "date": "2026-12-15",
+  "dateDisplay": "15 Dec 2026",
+  "mins": 12,
+  "image": "assets/art-47.webp",
+  "imageAlt": {
+   "ur": "Class 9 important short questions poster — neeli aur sunheri illustration, saare subjects ke naam",
+   "en": "Class 9 important short questions poster — navy and gold illustration with all subject names"
+  },
+  "featured": false,
+  "featuredOrder": null,
+  "cover": {
+   "ur": "Class 9 Important Short Questions",
+   "en": "Class 9 Important Short Questions"
+  }
+ },
+ {
   "id": 46,
   "slug": "passport-size-photo-mobile-se-kaise-banayein",
   "cat": "ai-photo",
