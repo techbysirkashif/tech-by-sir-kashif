@@ -874,3 +874,71 @@ input,select,textarea{font-size:16px}
 .about-skills{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}.sk-chip{background:rgba(255,184,28,.12);border:1px solid rgba(255,184,28,.45);color:#FFE9B8;font-size:.74rem;font-weight:700;border-radius:999px;padding:5px 11px;line-height:1.2}
 
 .about-txt h2 .gold{margin-left:.22em}
+
+/* ===== Color visibility fix 2026-12-14 ===== */
+:root{--muted:#3F4C63;--line:#B7C5DB}
+@media (prefers-color-scheme: dark){:root{--muted:#C9D6EA;--line:#35538A}}
+/* FAQ (sawal wala) — sawal wazeh, jawab saaf, open state alag */
+.faq-item{border:1.5px solid var(--line)}
+.faq-item summary{color:var(--navy);font-size:1.02rem;line-height:1.45}
+.faq-item summary::after{content:"+";width:30px;height:30px;border-radius:50%;background:var(--royal);color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;line-height:1}
+.faq-item[open]{border-color:var(--royal);background:#EFF4FE}
+.faq-item[open] summary{color:var(--royal-dark)}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item p{color:#24344D;font-size:.97rem}
+.faq-item p a{color:var(--royal-dark);font-weight:700}
+@media (prefers-color-scheme: dark){
+  .faq-item summary{color:#FFFFFF}
+  .faq-item[open]{background:#10234D}
+  .faq-item[open] summary{color:#8FB4FF}
+  .faq-item p{color:#DCE6F7}
+  .faq-item p a{color:#8FB4FF}
+}
+/* Cards, meta, section text — zyada wazeh */
+.sec-head p{font-weight:600}
+.sec-head .kicker{color:var(--royal-dark);border-color:#B7C5DB}
+.meta{font-weight:700}
+.breadcrumb{color:#3F4C63}
+.breadcrumb a{color:var(--royal-dark)}
+.tagchip{color:#24344D;border-color:#B7C5DB;background:#EDF2FA}
+@media (prefers-color-scheme: dark){
+  .sec-head .kicker{color:#8FB4FF;background:#12295E}
+  .breadcrumb{color:#C9D6EA}
+  .breadcrumb a{color:#8FB4FF}
+  .tagchip{color:#DCE6F7;background:#14233F}
+}
+/* Navy surfaces par halka text zyada roshan */
+.topbar{color:#CBD6E8}
+.topbar span:last-child{color:#6FB3DC}
+.logo span.sub{color:#CBD6E8}
+footer{color:#CBD6E8}
+.foot-disclosure{opacity:1;color:#A9BCD9}
+.pro-strip p{color:#CBD6E8 !important}
+.pro-strip .steps span{color:#CBD6E8}
+.about p{color:#CBD6E8}
+.lb-caption{color:#CBD6E8}
+#cookieBanner a{color:#7EC8F0 !important}
+#cookieBanner button{border-color:rgba(255,255,255,.45) !important}
+
+/* Category count/tag colors — AA contrast */
+.cat-ai .count,.cat-ai .tag,.cat-ai .cat-go{color:#1D5C85}
+.cat-earning .count,.cat-earning .tag,.cat-earning .cat-go{color:#0F6B32}
+.cat-battery .count,.cat-battery .tag,.cat-battery .cat-go{color:#9A4408}
+.cat-overheating .count,.cat-overheating .tag,.cat-overheating .cat-go{color:#A33509}
+.cat-num{color:rgba(255,255,255,.5)}
+/* Price cards */
+.rh-stars .stars{color:#B45309}
+.rh-pricebox .lbl em{color:#0B6B43}
+.rh-pros li::before{color:#0B6B43}
+.rh-table td:first-child,.rh-table th:first-child{color:#24344D}
+.rh-compare-empty{border-color:#B7C5DB}
+@media (prefers-color-scheme: dark){
+  .rh-stars .stars{color:#FFC94D}
+  .rh-pricebox .lbl em{color:#34C98E}
+  .rh-pros li::before{color:#34C98E}
+  .rh-table td:first-child,.rh-table th:first-child{color:#DCE6F7}
+  .cat-ai .count,.cat-ai .tag,.cat-ai .cat-go{color:#7EC8F0}
+  .cat-earning .count,.cat-earning .tag,.cat-earning .cat-go{color:#4ADE80}
+  .cat-battery .count,.cat-battery .tag,.cat-battery .cat-go{color:#FBBF24}
+  .cat-overheating .count,.cat-overheating .tag,.cat-overheating .cat-go{color:#FB923C}
+}

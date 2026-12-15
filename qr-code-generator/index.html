@@ -155,6 +155,92 @@ footer nav a{font-size:.88rem}
 .tbsr-agg-card .tbsr-stars{font-size:1rem}
 
 </style>
+<style>
+/* ===== Color visibility fix 2026-12-14 ===== */
+:root{--muted:#3F4C63;--line:#B7C5DB}
+@media (prefers-color-scheme: dark){:root{--muted:#C9D6EA;--line:#35538A}}
+/* FAQ (sawal wala) — sawal wazeh, jawab saaf, open state alag */
+.faq-item{border:1.5px solid var(--line)}
+.faq-item summary{color:var(--navy);font-size:1.02rem;line-height:1.45}
+.faq-item summary::after{content:"+";width:30px;height:30px;border-radius:50%;background:var(--royal);color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;line-height:1}
+.faq-item[open]{border-color:var(--royal);background:#EFF4FE}
+.faq-item[open] summary{color:var(--royal-dark)}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item p{color:#24344D;font-size:.97rem}
+.faq-item p a{color:var(--royal-dark);font-weight:700}
+@media (prefers-color-scheme: dark){
+  .faq-item summary{color:#FFFFFF}
+  .faq-item[open]{background:#10234D}
+  .faq-item[open] summary{color:#8FB4FF}
+  .faq-item p{color:#DCE6F7}
+  .faq-item p a{color:#8FB4FF}
+}
+/* Cards, meta, section text — zyada wazeh */
+.sec-head p{font-weight:600}
+.sec-head .kicker{color:var(--royal-dark);border-color:#B7C5DB}
+.meta{font-weight:700}
+.breadcrumb{color:#3F4C63}
+.breadcrumb a{color:var(--royal-dark)}
+.tagchip{color:#24344D;border-color:#B7C5DB;background:#EDF2FA}
+@media (prefers-color-scheme: dark){
+  .sec-head .kicker{color:#8FB4FF;background:#12295E}
+  .breadcrumb{color:#C9D6EA}
+  .breadcrumb a{color:#8FB4FF}
+  .tagchip{color:#DCE6F7;background:#14233F}
+}
+/* Navy surfaces par halka text zyada roshan */
+.topbar{color:#CBD6E8}
+.topbar span:last-child{color:#6FB3DC}
+.logo span.sub{color:#CBD6E8}
+footer{color:#CBD6E8}
+.foot-disclosure{opacity:1;color:#A9BCD9}
+.pro-strip p{color:#CBD6E8 !important}
+.pro-strip .steps span{color:#CBD6E8}
+.about p{color:#CBD6E8}
+.lb-caption{color:#CBD6E8}
+#cookieBanner a{color:#7EC8F0 !important}
+#cookieBanner button{border-color:rgba(255,255,255,.45) !important}
+
+/* Tool landing small sections */
+.hero{background:linear-gradient(135deg,#0A1830 0%,#12308F 55%,#1841C9 100%)}
+.crumb{color:#3F4C63}
+.crumb a{color:var(--royal-dark)}
+.lp-hero p{color:#33415C;font-weight:500}
+.lp-sec h2,.lp-feat b,.lp-who-card h3,.lp-step h3,.lp-scen h3,.lp-tool-card h3{color:var(--navy)}
+.lp-feat span,.lp-who-card p,.lp-step p,.lp-scen p,.lp-tool-card p,.lp-sec>p.lp-lead{color:#33415C}
+.lp-feat,.lp-who-card,.lp-step,.lp-scen,.lp-tool-card{border:1.5px solid #B7C5DB}
+.faq details{border:1.5px solid #B7C5DB}
+.faq summary{color:var(--navy);font-size:1.02rem}
+.faq details[open]{border-color:var(--royal);background:#EFF4FE}
+.faq p{color:#24344D}
+.hint,.note,.dz-small,.stat span,.result .next{color:#3F4C63}
+input[type=number],input[type=text]{border-color:#B7C5DB}
+.rv-star{color:#8FA3BC}
+.rv-star.on{color:#D97706}
+.tbsr-agg .tbsr-stars,.rv-mine-stars{color:#B45309}
+.rv-review .rv-sub,.rv-mine-meta,.tbsr-agg{color:#3F4C63}
+.rv-field input,.rv-field textarea{border:1.5px solid #B7C5DB}
+.rv-field input::placeholder,.rv-field textarea::placeholder{color:#5B6779;opacity:1}
+@media (prefers-color-scheme: dark){
+  .crumb{color:#C9D6EA}
+  .crumb a{color:#8FB4FF}
+  .lp-hero p{color:#DCE6F7}
+  .lp-sec h2,.lp-feat b,.lp-who-card h3,.lp-step h3,.lp-scen h3,.lp-tool-card h3{color:#FFFFFF}
+  .lp-feat span,.lp-who-card p,.lp-step p,.lp-scen p,.lp-tool-card p,.lp-sec>p.lp-lead{color:#C9D6EA}
+  .lp-feat,.lp-who-card,.lp-step,.lp-scen,.lp-tool-card{border-color:#35538A}
+  .faq details{border-color:#35538A}
+  .faq summary{color:#FFFFFF}
+  .faq details[open]{background:#10234D}
+  .faq p{color:#DCE6F7}
+  .hint,.note,.dz-small,.stat span,.result .next{color:#C9D6EA}
+  input[type=number],input[type=text]{border-color:#35538A}
+  .rv-star{color:#5B7BA8}
+  .rv-star.on{color:#FFC94D}
+  .tbsr-agg .tbsr-stars,.rv-mine-stars{color:#FFC94D}
+  .rv-review .rv-sub,.rv-mine-meta,.tbsr-agg{color:#C9D6EA}
+  .rv-field input::placeholder,.rv-field textarea::placeholder{color:#8FA3BC}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
